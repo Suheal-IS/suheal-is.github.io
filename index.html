@@ -1,0 +1,2354 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Suheal I S | Senior Automation Engineer &amp; AI/ML Full Stack Portfolio</title>
+<!-- Google Fonts: Inter, JetBrains Mono & Playfair Display -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet"/>
+<!-- Font Awesome 6 for Crisp Technical & UI Icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+            serifCert: ['Playfair Display', 'Georgia', 'serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              200: '#c7d2fe',
+              300: '#a5b4fc',
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              800: '#3730a3',
+              900: '#312e81',
+              950: '#1e1b4b',
+            },
+            slatex: {
+              850: '#151e32',
+              900: '#0f172a',
+              950: '#090d16',
+            }
+          },
+          boxShadow: {
+            'glow': '0 0 32px -5px rgba(99, 102, 241, 0.4)',
+            'card-dark': '0 12px 32px -10px rgba(0, 0, 0, 0.55)',
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(99, 102, 241, 0.45);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(99, 102, 241, 0.75);
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      section {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
+
+    @keyframes pulseRing {
+      0% { transform: scale(0.95); opacity: 0.85; }
+      70% { transform: scale(1.4); opacity: 0; }
+      100% { transform: scale(0.95); opacity: 0; }
+    }
+    .status-pulse::before {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      border-radius: 9999px;
+      background-color: #10b981;
+      animation: pulseRing 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono, monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-2{left:0.5rem;right:0.5rem}.-bottom-24{bottom:-6rem}.-left-24{left:-6rem}.-left-\[33px\]{left:-33px}.-right-24{right:-6rem}.-top-24{top:-6rem}.bottom-2{bottom:0.5rem}.bottom-5{bottom:1.25rem}.left-3\.5{left:0.875rem}.right-5{right:1.25rem}.top-0{top:0px}.top-1\/2{top:50%}.top-7{top:1.75rem}.right-0{right:0px}.right-2{right:0.5rem}.top-2{top:0.5rem}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-3{margin-bottom:0.75rem}.mr-1{margin-right:0.25rem}.mr-1\.5{margin-right:0.375rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-16{margin-top:4rem}.mt-2{margin-top:0.5rem}.mt-4{margin-top:1rem}.mt-8{margin-top:2rem}.mt-3{margin-top:0.75rem}.mt-5{margin-top:1.25rem}.line-clamp-3{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-4{height:1rem}.h-56{height:14rem}.h-8{height:2rem}.h-80{height:20rem}.h-9{height:2.25rem}.h-full{height:100%}.h-1{height:0.25rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-12{height:3rem}.h-24{height:6rem}.h-5{height:1.25rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-4{width:1rem}.w-48{width:12rem}.w-8{width:2rem}.w-80{width:20rem}.w-9{width:2.25rem}.w-full{width:100%}.w-1{width:0.25rem}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-12{width:3rem}.w-14{width:3.5rem}.w-24{width:6rem}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.scroll-mt-24{scroll-margin-top:6rem}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-end{align-items:flex-end}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-16 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(4rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(4rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-0\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.125rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.125rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.scroll-smooth{scroll-behavior:smooth}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-all{word-break:break-all}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-\[20px\]{border-radius:20px}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.rounded{border-radius:0.25rem}.rounded-bl-full{border-bottom-left-radius:9999px}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-l-2{border-left-width:2px}.border-t{border-top-width:1px}.border-b-2{border-bottom-width:2px}.border-r-2{border-right-width:2px}.border-t-2{border-top-width:2px}.border-brand-200\/60{border-color:rgb(199 210 254 / 0.6)}.border-brand-200\/70{border-color:rgb(199 210 254 / 0.7)}.border-brand-500\/20{border-color:rgb(99 102 241 / 0.2)}.border-brand-500\/40{border-color:rgb(99 102 241 / 0.4)}.border-emerald-500\/25{border-color:rgb(16 185 129 / 0.25)}.border-emerald-500\/30{border-color:rgb(16 185 129 / 0.3)}.border-indigo-200\/60{border-color:rgb(199 210 254 / 0.6)}.border-indigo-500\/30{border-color:rgb(99 102 241 / 0.3)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/60{border-color:rgb(226 232 240 / 0.6)}.border-slate-200\/70{border-color:rgb(226 232 240 / 0.7)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-slate-200\/90{border-color:rgb(226 232 240 / 0.9)}.border-slate-300\/60{border-color:rgb(203 213 225 / 0.6)}.border-\[\#102a54\]{--tw-border-opacity:1;border-color:rgb(16 42 84 / var(--tw-border-opacity, 1))}.border-amber-400{--tw-border-opacity:1;border-color:rgb(251 191 36 / var(--tw-border-opacity, 1))}.border-amber-400\/50{border-color:rgb(251 191 36 / 0.5)}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.border-blue-900\/30{border-color:rgb(30 58 138 / 0.3)}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-sky-700\/30{border-color:rgb(3 105 161 / 0.3)}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-900{--tw-border-opacity:1;border-color:rgb(15 23 42 / var(--tw-border-opacity, 1))}.bg-amber-500\/15{background-color:rgb(245 158 11 / 0.15)}.bg-brand-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-brand-500\/10{background-color:rgb(99 102 241 / 0.1)}.bg-brand-500\/15{background-color:rgb(99 102 241 / 0.15)}.bg-brand-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-emerald-500{--tw-bg-opacity:1;background-color:rgb(16 185 129 / var(--tw-bg-opacity, 1))}.bg-emerald-500\/10{background-color:rgb(16 185 129 / 0.1)}.bg-emerald-500\/15{background-color:rgb(16 185 129 / 0.15)}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-500{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.bg-indigo-500\/10{background-color:rgb(99 102 241 / 0.1)}.bg-indigo-500\/15{background-color:rgb(99 102 241 / 0.15)}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-200\/70{background-color:rgb(226 232 240 / 0.7)}.bg-slate-200\/80{background-color:rgb(226 232 240 / 0.8)}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-50\/90{background-color:rgb(248 250 252 / 0.9)}.bg-slate-950\/70{background-color:rgb(2 6 23 / 0.7)}.bg-slate-950\/75{background-color:rgb(2 6 23 / 0.75)}.bg-slate-950\/85{background-color:rgb(2 6 23 / 0.85)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/85{background-color:rgb(255 255 255 / 0.85)}.bg-\[\#102a54\]{--tw-bg-opacity:1;background-color:rgb(16 42 84 / var(--tw-bg-opacity, 1))}.bg-\[\#f4f6fa\]{--tw-bg-opacity:1;background-color:rgb(244 246 250 / var(--tw-bg-opacity, 1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-400\/15{background-color:rgb(251 191 36 / 0.15)}.bg-amber-400\/20{background-color:rgb(251 191 36 / 0.2)}.bg-amber-400\/60{background-color:rgb(251 191 36 / 0.6)}.bg-amber-500{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-sky-500{--tw-bg-opacity:1;background-color:rgb(14 165 233 / var(--tw-bg-opacity, 1))}.bg-slate-300{--tw-bg-opacity:1;background-color:rgb(203 213 225 / var(--tw-bg-opacity, 1))}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.bg-gradient-to-br{background-image:linear-gradient(to bottom right, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-brand-500{--tw-gradient-from:#6366f1 var(--tw-gradient-from-position);--tw-gradient-to:rgb(99 102 241 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-brand-600{--tw-gradient-from:#4f46e5 var(--tw-gradient-from-position);--tw-gradient-to:rgb(79 70 229 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-indigo-500{--tw-gradient-to:rgb(99 102 241 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #6366f1 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-cyan-400{--tw-gradient-to:#22d3ee var(--tw-gradient-to-position)}.to-cyan-500{--tw-gradient-to:#06b6d4 var(--tw-gradient-to-position)}.to-indigo-700{--tw-gradient-to:#4338ca var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.object-cover{object-fit:cover}.object-top{object-position:top}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-10{padding-top:2.5rem;padding-bottom:2.5rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-8{padding-top:2rem;padding-bottom:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-4{padding-bottom:1rem}.pl-6{padding-left:1.5rem}.pl-9{padding-left:2.25rem}.pr-4{padding-right:1rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-5{padding-top:1.25rem}.pt-6{padding-top:1.5rem}.pb-3{padding-bottom:0.75rem}.pt-2\.5{padding-top:0.625rem}.pt-3{padding-top:0.75rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:JetBrains Mono, monospace}.font-sans{font-family:Inter, system-ui, sans-serif}.font-serifCert{font-family:Playfair Display, Georgia, serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[10px\]{font-size:10px}.text-\[9px\]{font-size:9px}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-wide{letter-spacing:0.025em}.tracking-widest{letter-spacing:0.1em}.text-amber-500{--tw-text-opacity:1;color:rgb(245 158 11 / var(--tw-text-opacity, 1))}.text-amber-600{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-brand-300{--tw-text-opacity:1;color:rgb(165 180 252 / var(--tw-text-opacity, 1))}.text-brand-500{--tw-text-opacity:1;color:rgb(99 102 241 / var(--tw-text-opacity, 1))}.text-brand-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-brand-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-cyan-500{--tw-text-opacity:1;color:rgb(6 182 212 / var(--tw-text-opacity, 1))}.text-emerald-500{--tw-text-opacity:1;color:rgb(16 185 129 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-indigo-500{--tw-text-opacity:1;color:rgb(99 102 241 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-rose-500{--tw-text-opacity:1;color:rgb(244 63 94 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-\[\#102a54\]{--tw-text-opacity:1;color:rgb(16 42 84 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-indigo-950{--tw-text-opacity:1;color:rgb(30 27 75 / var(--tw-text-opacity, 1))}.text-sky-600{--tw-text-opacity:1;color:rgb(2 132 199 / var(--tw-text-opacity, 1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-80{opacity:0.8}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-glow{--tw-shadow:0 0 32px -5px rgba(99, 102, 241, 0.4);--tw-shadow-colored:0 0 32px -5px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-brand-600\/25{--tw-shadow-color:rgb(79 70 229 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.shadow-rose-600\/25{--tw-shadow-color:rgb(225 29 72 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-slate-50{--tw-ring-opacity:1;--tw-ring-color:rgb(248 250 252 / var(--tw-ring-opacity, 1))}.blur-3xl{--tw-blur:blur(64px);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-sm{--tw-backdrop-blur:blur(4px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-brand-500 *::selection{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-brand-500::selection{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:border-brand-500:hover{--tw-border-opacity:1;border-color:rgb(99 102 241 / var(--tw-border-opacity, 1))}.hover\:border-brand-500\/60:hover{border-color:rgb(99 102 241 / 0.6)}.hover\:border-brand-500\/70:hover{border-color:rgb(99 102 241 / 0.7)}.hover\:bg-brand-50:hover{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.hover\:bg-brand-500:hover{--tw-bg-opacity:1;background-color:rgb(99 102 241 / var(--tw-bg-opacity, 1))}.hover\:bg-brand-600:hover{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-500\/20:hover{background-color:rgb(16 185 129 / 0.2)}.hover\:bg-rose-500:hover{--tw-bg-opacity:1;background-color:rgb(244 63 94 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:text-brand-600:hover{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.hover\:text-rose-500:hover{--tw-text-opacity:1;color:rgb(244 63 94 / var(--tw-text-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:underline:hover{-webkit-text-decoration-line:underline;text-decoration-line:underline}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.hover\:shadow-xl:hover{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-brand-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(99 102 241 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:scale-105{--tw-scale-x:1.05;--tw-scale-y:1.05;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-\[1\.02\]{--tw-scale-x:1.02;--tw-scale-y:1.02;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-110{--tw-scale-x:1.1;--tw-scale-y:1.1;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:scale-\[1\.01\]{--tw-scale-x:1.01;--tw-scale-y:1.01;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.group:hover .group-hover\:text-brand-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.group:hover .group-hover\:opacity-100{opacity:1}.dark\:border-brand-800\/60:is(.dark *){border-color:rgb(55 48 163 / 0.6)}.dark\:border-brand-800\/70:is(.dark *){border-color:rgb(55 48 163 / 0.7)}.dark\:border-indigo-800\/60:is(.dark *){border-color:rgb(55 48 163 / 0.6)}.dark\:border-slate-700:is(.dark *){--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.dark\:border-slate-700\/80:is(.dark *){border-color:rgb(51 65 85 / 0.8)}.dark\:border-slate-800:is(.dark *){--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.dark\:border-slate-800\/60:is(.dark *){border-color:rgb(30 41 59 / 0.6)}.dark\:border-slate-800\/80:is(.dark *){border-color:rgb(30 41 59 / 0.8)}.dark\:border-slate-800\/90:is(.dark *){border-color:rgb(30 41 59 / 0.9)}.dark\:bg-brand-600:is(.dark *){--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.dark\:bg-brand-950\/60:is(.dark *){background-color:rgb(30 27 75 / 0.6)}.dark\:bg-indigo-950\/60:is(.dark *){background-color:rgb(30 27 75 / 0.6)}.dark\:bg-slate-800:is(.dark *){--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.dark\:bg-slate-800\/70:is(.dark *){background-color:rgb(30 41 59 / 0.7)}.dark\:bg-slate-800\/90:is(.dark *){background-color:rgb(30 41 59 / 0.9)}.dark\:bg-slate-900:is(.dark *){--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.dark\:bg-slatex-900:is(.dark *){--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.dark\:bg-slatex-900\/70:is(.dark *){background-color:rgb(15 23 42 / 0.7)}.dark\:bg-slatex-900\/90:is(.dark *){background-color:rgb(15 23 42 / 0.9)}.dark\:bg-slatex-950:is(.dark *){--tw-bg-opacity:1;background-color:rgb(9 13 22 / var(--tw-bg-opacity, 1))}.dark\:bg-slatex-950\/60:is(.dark *){background-color:rgb(9 13 22 / 0.6)}.dark\:bg-slatex-950\/70:is(.dark *){background-color:rgb(9 13 22 / 0.7)}.dark\:bg-slatex-950\/80:is(.dark *){background-color:rgb(9 13 22 / 0.8)}.dark\:bg-slatex-950\/85:is(.dark *){background-color:rgb(9 13 22 / 0.85)}.dark\:bg-brand-950\/70:is(.dark *){background-color:rgb(30 27 75 / 0.7)}.dark\:from-brand-400:is(.dark *){--tw-gradient-from:#818cf8 var(--tw-gradient-from-position);--tw-gradient-to:rgb(129 140 248 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.dark\:via-indigo-300:is(.dark *){--tw-gradient-to:rgb(165 180 252 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #a5b4fc var(--tw-gradient-via-position), var(--tw-gradient-to)}.dark\:to-cyan-300:is(.dark *){--tw-gradient-to:#67e8f9 var(--tw-gradient-to-position)}.dark\:text-amber-300:is(.dark *){--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.dark\:text-amber-400:is(.dark *){--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.dark\:text-brand-300:is(.dark *){--tw-text-opacity:1;color:rgb(165 180 252 / var(--tw-text-opacity, 1))}.dark\:text-brand-400:is(.dark *){--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.dark\:text-emerald-300:is(.dark *){--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.dark\:text-emerald-400:is(.dark *){--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.dark\:text-indigo-300:is(.dark *){--tw-text-opacity:1;color:rgb(165 180 252 / var(--tw-text-opacity, 1))}.dark\:text-indigo-400:is(.dark *){--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.dark\:text-slate-100:is(.dark *){--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.dark\:text-slate-200:is(.dark *){--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.dark\:text-slate-300:is(.dark *){--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.dark\:text-slate-400:is(.dark *){--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.dark\:text-white:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.dark\:shadow-card-dark:is(.dark *){--tw-shadow:0 12px 32px -10px rgba(0, 0, 0, 0.55);--tw-shadow-colored:0 12px 32px -10px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.dark\:ring-slatex-950:is(.dark *){--tw-ring-opacity:1;--tw-ring-color:rgb(9 13 22 / var(--tw-ring-opacity, 1))}.dark\:hover\:bg-brand-600:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.dark\:hover\:bg-brand-950\/60:hover:is(.dark *){background-color:rgb(30 27 75 / 0.6)}.dark\:hover\:bg-slate-700:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.dark\:hover\:bg-slate-800:hover:is(.dark *){--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.dark\:hover\:text-brand-400:hover:is(.dark *){--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}.dark\:hover\:text-white:hover:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.group:hover .dark\:group-hover\:text-brand-400:is(.dark *){--tw-text-opacity:1;color:rgb(129 140 248 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:-left-\[41px\]{left:-41px}.sm\:inline{display:inline}.sm\:h-60{height:15rem}.sm\:h-12{height:3rem}.sm\:h-14{height:3.5rem}.sm\:h-9{height:2.25rem}.sm\:w-52{width:13rem}.sm\:w-64{width:16rem}.sm\:w-12{width:3rem}.sm\:w-14{width:3.5rem}.sm\:w-20{width:5rem}.sm\:w-9{width:2.25rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:flex-col{flex-direction:column}.sm\:items-end{align-items:flex-end}.sm\:items-center{align-items:center}.sm\:gap-0{gap:0px}.sm\:gap-2{gap:0.5rem}.sm\:gap-3{gap:0.75rem}.sm\:space-y-20 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(5rem * var(--tw-space-y-reverse))}.sm\:space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.sm\:p-10{padding:2.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:p-7{padding:1.75rem}.sm\:p-8{padding:2rem}.sm\:px-3{padding-left:0.75rem;padding-right:0.75rem}.sm\:px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-12{padding-top:3rem;padding-bottom:3rem}.sm\:py-4{padding-top:1rem;padding-bottom:1rem}.sm\:py-5{padding-top:1.25rem;padding-bottom:1.25rem}.sm\:pl-8{padding-left:2rem}.sm\:text-left{text-align:left}.sm\:text-right{text-align:right}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-\[11px\]{font-size:11px}.sm\:text-xs{font-size:0.75rem;line-height:1rem}}@media (min-width: 768px){.md\:inline{display:inline}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}.md\:items-center{align-items:center}.md\:self-center{align-self:center}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:flex{display:flex}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-start{align-items:flex-start}.lg\:items-end{align-items:flex-end}.lg\:justify-start{justify-content:flex-start}.lg\:gap-12{gap:3rem}.lg\:p-12{padding:3rem}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:text-left{text-align:left}.lg\:text-5xl{font-size:3rem;line-height:1}.lg\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 1280px){.xl\:inline-flex{display:inline-flex}.xl\:hidden{display:none}}</style><script>window.__EMBEDDED_PORTFOLIO_ASSETS__ = {"photo":"data:image/svg+xml;utf8,%0A%20%20%20%20%20%20%20%20%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20340%22%20width%3D%22300%22%20height%3D%22340%22%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%22blazerGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172038%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%230f172a%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231e293b%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%22skinGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f1c5a8%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e0aa87%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%20%20%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%3Crect%20width%3D%22300%22%20height%3D%22340%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M24%20340%20C26%20268%2C%2065%20245%2C%20108%20236%20L150%20326%20L192%20236%20C235%20245%2C%20274%20268%2C%20276%20340%20Z%22%20fill%3D%22url(%23blazerGrad)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M108%20236%20L132%20288%20L150%20326%20L112%20296%20L96%20244%20Z%22%20fill%3D%22%231e293b%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M192%20236%20L168%20288%20L150%20326%20L188%20296%20L204%20244%20Z%22%20fill%3D%22%231e293b%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M112%20236%20Q150%20258%20188%20236%20L150%20322%20Z%22%20fill%3D%22%23f8fafc%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M114%20236%20Q150%20252%20186%20236%22%20fill%3D%22none%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Crect%20x%3D%22128%22%20y%3D%22192%22%20width%3D%2244%22%20height%3D%2252%22%20rx%3D%2216%22%20fill%3D%22url(%23skinGrad)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cellipse%20cx%3D%22101%22%20cy%3D%22146%22%20rx%3D%228%22%20ry%3D%2215%22%20fill%3D%22%23e5b08e%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cellipse%20cx%3D%22199%22%20cy%3D%22146%22%20rx%3D%228%22%20ry%3D%2215%22%20fill%3D%22%23e5b08e%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M103%20116%20C103%2078%2C%20197%2078%2C%20197%20116%20L195%20162%20C193%20192%2C%20172%20208%2C%20150%20208%20C128%20208%2C%20107%20192%2C%20105%20162%20Z%22%20fill%3D%22url(%23skinGrad)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M105%20154%20C106%20188%2C%20126%20208%2C%20150%20208%20C174%20208%2C%20194%20188%2C%20195%20154%20L191%20154%20C188%20181%2C%20171%20196%2C%20150%20196%20C129%20196%2C%20112%20181%2C%20109%20154%20Z%22%20fill%3D%22%231f242d%22%20opacity%3D%220.88%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M131%20172%20Q150%20164%20169%20172%20Q166%20177%20150%20174%20Q134%20177%20131%20172%20Z%22%20fill%3D%22%23181c24%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cellipse%20cx%3D%22150%22%20cy%3D%22187%22%20rx%3D%228%22%20ry%3D%223.5%22%20fill%3D%22%231f242d%22%20opacity%3D%220.85%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M137%20178%20Q150%20184%20163%20178%22%20fill%3D%22none%22%20stroke%3D%22%239f5848%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M117%20132%20Q129%20127%20140%20132%22%20fill%3D%22none%22%20stroke%3D%22%23181c24%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M160%20132%20Q171%20127%20183%20132%22%20fill%3D%22none%22%20stroke%3D%22%23181c24%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cellipse%20cx%3D%22129%22%20cy%3D%22141%22%20rx%3D%226.5%22%20ry%3D%224.5%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22129%22%20cy%3D%22141%22%20r%3D%223.2%22%20fill%3D%22%231e1b18%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cellipse%20cx%3D%22171%22%20cy%3D%22141%22%20rx%3D%226.5%22%20ry%3D%224.5%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22171%22%20cy%3D%22141%22%20r%3D%223.2%22%20fill%3D%22%231e1b18%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M150%20139%20L147%20158%20Q150%20161%20154%20158%22%20fill%3D%22none%22%20stroke%3D%22%23c88d6b%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M99%20124%20C95%2084%2C%20116%2058%2C%20150%2058%20C184%2058%2C%20205%2084%2C%20201%20124%20C198%20104%2C%20186%2094%2C%20150%2094%20C114%2094%2C%20102%20104%2C%2099%20124%20Z%22%20fill%3D%22%2314171f%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22116%22%20cy%3D%2276%22%20r%3D%2216%22%20fill%3D%22%2314171f%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22138%22%20cy%3D%2267%22%20r%3D%2218%22%20fill%3D%22%2314171f%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22164%22%20cy%3D%2268%22%20r%3D%2218%22%20fill%3D%22%2314171f%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22185%22%20cy%3D%2278%22%20r%3D%2215%22%20fill%3D%22%2314171f%22%2F%3E%0A%20%20%20%20%20%20%20%20%3C%2Fsvg%3E%0A%20%20%20%20%20%20","certs":{}};</script></head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slatex-950 dark:text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white transition-colors duration-300">
+<!-- Toast Notification Container (Replaces alert() cleanly) -->
+<div class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none" id="toast-container"></div>
+<!-- Hidden File Inputs for Portrait & Original Certificate Attachment -->
+<input accept="image/*" class="hidden" id="photo-upload-input" onchange="handlePhotoUpload(event)" type="file"/>
+<input accept=".pdf,image/*" class="hidden" id="cert-upload-input" onchange="handleCertFileUpload(event)" type="file"/>
+<!-- Top Sticky Glassmorphic Navigation Bar -->
+<header class="sticky top-0 z-40 w-full backdrop-blur-xl bg-white/85 dark:bg-slatex-950/85 border-b border-slate-200/80 dark:border-slate-800/80 transition-colors">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-3">
+<!-- Brand + Custom Domain Link Badge -->
+<div class="flex items-center gap-3 min-w-0">
+<a class="flex items-center gap-2.5 group focus:outline-none" href="#top">
+<div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-indigo-700 flex items-center justify-center text-white font-bold text-sm shadow-md group-hover:scale-105 transition-transform">
+            SI
+          </div>
+<div class="flex flex-col">
+<span class="font-bold tracking-tight text-slate-900 dark:text-white text-sm sm:text-base leading-none">Suheal I S</span>
+<span class="font-mono text-[11px] text-brand-600 dark:text-brand-400 leading-tight mt-0.5 truncate">suheal-is.dev</span>
+</div>
+</a>
+<!-- Domain Pill with One-Click Copy -->
+<button class="hidden xl:inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono bg-slate-100 hover:bg-brand-50 dark:bg-slate-900 dark:hover:bg-brand-950/60 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 transition-all cursor-pointer" onclick="copyPortfolioLink()" title="Copy Portfolio Link (https://suheal-is.dev/suheal-is-portfolio)">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+<span>suheal-is.dev/suheal-is-portfolio</span>
+<i class="fa-regular fa-copy text-brand-500"></i>
+</button>
+</div>
+<!-- Desktop Section Links -->
+<nav class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-600 dark:text-slate-300">
+<a class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors" href="#top">About</a>
+<a class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors" href="#experience">Experience</a>
+<a class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors" href="#projects">Projects</a>
+<a class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors" href="#certificates">Certificates</a>
+<a class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors" href="#skills">Skills</a>
+<a class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors" href="#education">Education</a>
+<button class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors cursor-pointer" onclick="openContactDrawer()">Contact</button>
+</nav>
+<!-- Action Buttons: Copy Link, Standalone HTML Export, Print CV, Message via Gmail, Theme Toggle -->
+<div class="flex items-center gap-1.5 sm:gap-2 no-print">
+<button aria-label="Copy Portfolio Link" class="xl:hidden inline-flex items-center justify-center p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700/80 transition-colors cursor-pointer" onclick="copyPortfolioLink()" title="Copy Portfolio Link">
+<i class="fa-solid fa-link text-xs"></i>
+</button>
+<button class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl text-xs font-medium bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30 transition-all cursor-pointer" onclick="exportStandaloneHTML()" title="Download self-contained HTML file with your attached photo &amp; certificates permanently embedded">
+<i class="fa-solid fa-file-arrow-down text-emerald-500"></i>
+<span class="hidden md:inline">Download Standalone HTML</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl text-xs font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-700/80 transition-all cursor-pointer" onclick="window.print()" title="Print or Export CV as PDF">
+<i class="fa-solid fa-print text-brand-500"></i>
+<span class="hidden sm:inline">Print / Export CV</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3 sm:px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-brand-600 hover:bg-brand-500 text-white shadow-md shadow-brand-600/25 transition-all cursor-pointer" onclick="openContactDrawer()">
+<i class="fa-brands fa-google"></i>
+<span>Message Suheal I S</span>
+</button>
+<button aria-label="Toggle Light/Dark Mode" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-slate-700 dark:text-amber-300 border border-slate-200/80 dark:border-slate-700/80 transition-all cursor-pointer" id="theme-toggle" onclick="toggleTheme()" title="Toggle Dark / Light Mode">
+<i class="fa-solid fa-sun text-sm" id="theme-icon"></i>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Container -->
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-16 sm:space-y-20" id="top">
+<!-- 1. HERO & PROFILE SECTION WITH PERSISTENT EXECUTIVE PORTRAIT -->
+<section class="relative overflow-hidden rounded-3xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 shadow-xl dark:shadow-card-dark p-6 sm:p-10 lg:p-12">
+<!-- Subtle Decorative Background Gradient Blobs -->
+<div class="pointer-events-none absolute -top-24 -right-24 w-80 h-80 rounded-full bg-brand-500/15 blur-3xl"></div>
+<div class="pointer-events-none absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-indigo-500/10 blur-3xl"></div>
+<div class="relative z-10 flex flex-col lg:flex-row items-center lg:items-start gap-8 lg:gap-12">
+<!-- Executive Portrait Frame with Click-to-Upload, Drag-and-Drop & Auto-Persistence -->
+<div class="flex flex-col items-center shrink-0">
+<div class="relative group cursor-pointer" id="photo-drop-zone" onclick="document.getElementById('photo-upload-input').click()" ondragleave="handlePhotoDragLeave(event)" ondragover="handlePhotoDragOver(event)" ondrop="handlePhotoDrop(event)" title="Click or Drag &amp; Drop Photo_2.jpg here (auto-saved across reloads)">
+<div class="w-48 h-56 sm:w-52 sm:h-60 rounded-3xl p-1.5 bg-gradient-to-br from-brand-500 via-indigo-500 to-cyan-400 shadow-glow transition-transform duration-300 group-hover:scale-[1.02]">
+<div class="w-full h-full rounded-[20px] overflow-hidden bg-white relative flex items-center justify-center">
+<!-- Automatically checks Photo_2.jpg -> Photo.jpg -> Saved Browser Storage -> Studio Portrait Illustration -->
+<img alt="Suheal I S — Senior Automation Engineer &amp; Full Stack Developer" class="w-full h-full object-cover object-top" id="profile-photo-img" onerror="handlePhotoChainError(this)" src="data:image/svg+xml;utf8,%0A%20%20%20%20%20%20%20%20%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20340%22%20width%3D%22300%22%20height%3D%22340%22%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%22blazerGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172038%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%230f172a%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%231e293b%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3ClinearGradient%20id%3D%22skinGrad%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f1c5a8%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23e0aa87%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%20%20%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%20%20%20%20%20%20%3Crect%20width%3D%22300%22%20height%3D%22340%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M24%20340%20C26%20268%2C%2065%20245%2C%20108%20236%20L150%20326%20L192%20236%20C235%20245%2C%20274%20268%2C%20276%20340%20Z%22%20fill%3D%22url(%23blazerGrad)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M108%20236%20L132%20288%20L150%20326%20L112%20296%20L96%20244%20Z%22%20fill%3D%22%231e293b%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M192%20236%20L168%20288%20L150%20326%20L188%20296%20L204%20244%20Z%22%20fill%3D%22%231e293b%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M112%20236%20Q150%20258%20188%20236%20L150%20322%20Z%22%20fill%3D%22%23f8fafc%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M114%20236%20Q150%20252%20186%20236%22%20fill%3D%22none%22%20stroke%3D%22%23cbd5e1%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Crect%20x%3D%22128%22%20y%3D%22192%22%20width%3D%2244%22%20height%3D%2252%22%20rx%3D%2216%22%20fill%3D%22url(%23skinGrad)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cellipse%20cx%3D%22101%22%20cy%3D%22146%22%20rx%3D%228%22%20ry%3D%2215%22%20fill%3D%22%23e5b08e%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cellipse%20cx%3D%22199%22%20cy%3D%22146%22%20rx%3D%228%22%20ry%3D%2215%22%20fill%3D%22%23e5b08e%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M103%20116%20C103%2078%2C%20197%2078%2C%20197%20116%20L195%20162%20C193%20192%2C%20172%20208%2C%20150%20208%20C128%20208%2C%20107%20192%2C%20105%20162%20Z%22%20fill%3D%22url(%23skinGrad)%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M105%20154%20C106%20188%2C%20126%20208%2C%20150%20208%20C174%20208%2C%20194%20188%2C%20195%20154%20L191%20154%20C188%20181%2C%20171%20196%2C%20150%20196%20C129%20196%2C%20112%20181%2C%20109%20154%20Z%22%20fill%3D%22%231f242d%22%20opacity%3D%220.88%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M131%20172%20Q150%20164%20169%20172%20Q166%20177%20150%20174%20Q134%20177%20131%20172%20Z%22%20fill%3D%22%23181c24%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cellipse%20cx%3D%22150%22%20cy%3D%22187%22%20rx%3D%228%22%20ry%3D%223.5%22%20fill%3D%22%231f242d%22%20opacity%3D%220.85%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M137%20178%20Q150%20184%20163%20178%22%20fill%3D%22none%22%20stroke%3D%22%239f5848%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M117%20132%20Q129%20127%20140%20132%22%20fill%3D%22none%22%20stroke%3D%22%23181c24%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M160%20132%20Q171%20127%20183%20132%22%20fill%3D%22none%22%20stroke%3D%22%23181c24%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cellipse%20cx%3D%22129%22%20cy%3D%22141%22%20rx%3D%226.5%22%20ry%3D%224.5%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22129%22%20cy%3D%22141%22%20r%3D%223.2%22%20fill%3D%22%231e1b18%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cellipse%20cx%3D%22171%22%20cy%3D%22141%22%20rx%3D%226.5%22%20ry%3D%224.5%22%20fill%3D%22%23ffffff%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22171%22%20cy%3D%22141%22%20r%3D%223.2%22%20fill%3D%22%231e1b18%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M150%20139%20L147%20158%20Q150%20161%20154%20158%22%20fill%3D%22none%22%20stroke%3D%22%23c88d6b%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Cpath%20d%3D%22M99%20124%20C95%2084%2C%20116%2058%2C%20150%2058%20C184%2058%2C%20205%2084%2C%20201%20124%20C198%20104%2C%20186%2094%2C%20150%2094%20C114%2094%2C%20102%20104%2C%2099%20124%20Z%22%20fill%3D%22%2314171f%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22116%22%20cy%3D%2276%22%20r%3D%2216%22%20fill%3D%22%2314171f%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22138%22%20cy%3D%2267%22%20r%3D%2218%22%20fill%3D%22%2314171f%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22164%22%20cy%3D%2268%22%20r%3D%2218%22%20fill%3D%22%2314171f%22%2F%3E%0A%20%20%20%20%20%20%20%20%20%20%3Ccircle%20cx%3D%22185%22%20cy%3D%2278%22%20r%3D%2215%22%20fill%3D%22%2314171f%22%2F%3E%0A%20%20%20%20%20%20%20%20%3C%2Fsvg%3E%0A%20%20%20%20%20%20"/>
+<!-- Subtle Hover Overlay -->
+<div class="no-print absolute inset-x-2 bottom-2 py-1.5 px-2.5 rounded-xl bg-slate-950/85 text-white text-[11px] font-medium backdrop-blur-md opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1.5">
+<i class="fa-solid fa-camera text-brand-300"></i>
+<span>Click / Drop Photo_2.jpg</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Active Status Badge & Persistence Controls -->
+<div class="mt-4 flex flex-col items-center gap-2">
+<span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30 shadow-sm">
+<span class="relative w-2.5 h-2.5 rounded-full bg-emerald-500 status-pulse"></span>
+              Open to Opportunities
+            </span>
+<div class="no-print flex flex-wrap items-center justify-center gap-2 text-[11px] font-mono">
+<button class="text-brand-600 dark:text-brand-400 hover:underline cursor-pointer" onclick="document.getElementById('photo-upload-input').click()" type="button">
+<i class="fa-solid fa-upload mr-1"></i>Attach Photo_2.jpg
+              </button>
+<span class="hidden text-emerald-600 dark:text-emerald-400" id="photo-saved-badge">
+                • Saved
+              </span>
+<button class="hidden text-slate-400 hover:text-rose-500 underline cursor-pointer" id="photo-reset-btn" onclick="resetSavedPhoto()" type="button">
+                Reset
+              </button>
+</div>
+<button class="no-print mt-1 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-[11px] font-medium bg-slate-100 hover:bg-brand-600 text-slate-700 hover:text-white dark:bg-slate-800 dark:hover:bg-brand-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer" onclick="exportStandaloneHTML()" title="Saves a permanent copy of this portfolio with your photo embedded inside" type="button">
+<i class="fa-solid fa-download"></i>
+<span>Download Standalone HTML</span>
+</button>
+</div>
+</div>
+<!-- Identity, Headline, Career Objective & Interactive Contact Chips -->
+<div class="flex-1 text-center lg:text-left space-y-5">
+<div>
+<!-- Clean Hero Badge without any '>_' symbols -->
+<div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-mono font-semibold bg-brand-500/10 text-brand-600 dark:text-brand-300 border border-brand-500/20 mb-3">
+<span>INTERACTIVE DIGITAL CV • B.TECH CSE (AI &amp; ML)</span>
+</div>
+<h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+              SUHEAL I S
+            </h1>
+<p class="mt-2 text-base sm:text-lg lg:text-xl font-semibold bg-gradient-to-r from-brand-600 via-indigo-500 to-cyan-500 dark:from-brand-400 dark:via-indigo-300 dark:to-cyan-300 bg-clip-text text-transparent">
+              Senior Automation Engineer &amp; Full Stack Developer (B.Tech CSE — AI &amp; ML)
+            </p>
+</div>
+<!-- Career Objective Callout -->
+<div class="p-4 sm:p-5 rounded-2xl bg-slate-50/90 dark:bg-slatex-950/70 border border-slate-200/80 dark:border-slate-800/80 text-left">
+<div class="text-xs font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-semibold mb-1.5 flex items-center gap-2">
+<i class="fa-solid fa-bullseye"></i> Career Objective
+            </div>
+<p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+              I am Self-motivated, Energized, Proactive candidate looking for an opportunity to utilize my knowledge, skill and ability to thrive the organization goal, as well as my need Hierarchy.
+            </p>
+</div>
+<!-- Clickable Contact Chips (Gmail Direct Compose) -->
+<div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 sm:gap-3">
+<a class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-100 hover:bg-brand-600 text-slate-800 hover:text-white dark:bg-slate-800/90 dark:hover:bg-brand-600 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-all shadow-sm" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=suheal2003@gmail.com&amp;su=Job%20Opportunity%20%E2%80%94%20Suheal%20I%20S" onclick="showToast('Opening Gmail Compose addressed to suheal2003@gmail.com')" rel="noopener noreferrer" target="_blank" title="Compose email in Gmail directly (suheal2003@gmail.com)">
+<i class="fa-solid fa-envelope text-rose-500"></i>
+<span>suheal2003@gmail.com</span>
+</a>
+<button class="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl text-xs font-mono bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/70 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition-all cursor-pointer" onclick="copyText('suheal2003@gmail.com', 'Gmail address')" title="Copy Gmail Address">
+<i class="fa-regular fa-copy"></i>
+</button>
+<a class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-100 hover:bg-brand-600 text-slate-800 hover:text-white dark:bg-slate-800/90 dark:hover:bg-brand-600 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-all shadow-sm" href="tel:+916361762590" rel="noopener noreferrer" target="_blank">
+<i class="fa-solid fa-phone text-emerald-500"></i>
+<span>+91 6361762590</span>
+</a>
+<span class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-slate-100 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+<i class="fa-solid fa-location-dot text-rose-500"></i>
+<span>Bengaluru, Karnataka, India</span>
+</span>
+</div>
+<!-- Language Proficiency Bar -->
+<div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-2 text-xs">
+<span class="font-mono font-semibold text-slate-500 dark:text-slate-400 mr-1">
+<i class="fa-solid fa-language text-brand-500 mr-1"></i>LANGUAGES:
+            </span>
+<span class="px-3 py-1 rounded-lg bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200/70 dark:border-brand-800/70 font-medium">English</span>
+<span class="px-3 py-1 rounded-lg bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200/70 dark:border-brand-800/70 font-medium">Hindi</span>
+<span class="px-3 py-1 rounded-lg bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200/70 dark:border-brand-800/70 font-medium">Kannada</span>
+<span class="px-3 py-1 rounded-lg bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200/70 dark:border-brand-800/70 font-medium">Tulu</span>
+</div>
+</div>
+</div>
+<!-- Quick Executive Summary Metrics Bar -->
+<div class="relative z-10 mt-8 pt-6 border-t border-slate-200/80 dark:border-slate-800/80 grid grid-cols-2 sm:grid-cols-4 gap-4">
+<div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slatex-950/60 border border-slate-200/60 dark:border-slate-800/60 text-center sm:text-left">
+<div class="text-xs font-mono text-slate-500 dark:text-slate-400">Latest Role</div>
+<div class="mt-1 text-sm sm:text-base font-bold text-slate-900 dark:text-white">Sr. Automation Eng.</div>
+<div class="text-xs text-brand-600 dark:text-brand-400">Tracxn Technologies</div>
+</div>
+<div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slatex-950/60 border border-slate-200/60 dark:border-slate-800/60 text-center sm:text-left">
+<div class="text-xs font-mono text-slate-500 dark:text-slate-400">Specialization</div>
+<div class="mt-1 text-sm sm:text-base font-bold text-slate-900 dark:text-white">AI, ML &amp; Full Stack</div>
+<div class="text-xs text-emerald-600 dark:text-emerald-400">Java • Python • Apps Script</div>
+</div>
+<div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slatex-950/60 border border-slate-200/60 dark:border-slate-800/60 text-center sm:text-left">
+<div class="text-xs font-mono text-slate-500 dark:text-slate-400">Verified Credentials</div>
+<div class="mt-1 text-sm sm:text-base font-bold text-slate-900 dark:text-white">4 Original Certificates</div>
+<div class="text-xs text-indigo-600 dark:text-indigo-400">KodNest • IIT-B • Simplilearn</div>
+</div>
+<div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-slatex-950/60 border border-slate-200/60 dark:border-slate-800/60 text-center sm:text-left">
+<div class="text-xs font-mono text-slate-500 dark:text-slate-400">Academic Projects</div>
+<div class="mt-1 text-sm sm:text-base font-bold text-slate-900 dark:text-white">4 End-to-End Builds</div>
+<div class="text-xs text-amber-600 dark:text-amber-400">LSTM • NLP Bot • IoT</div>
+</div>
+</div>
+</section>
+<!-- 2. INTERACTIVE WORK EXPERIENCE & TRAINING TIMELINE -->
+<section class="scroll-mt-24 space-y-6" id="experience">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+<div>
+<span class="text-xs font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">01 // Career Trajectory</span>
+<h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Work Experience &amp; Intensive Training</h2>
+</div>
+<!-- Timeline Filter Pills -->
+<div class="inline-flex p-1 rounded-xl bg-slate-200/70 dark:bg-slate-900 border border-slate-300/60 dark:border-slate-800 self-start no-print">
+<button class="tl-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-brand-600 text-slate-900 dark:text-white shadow-sm transition-all cursor-pointer" data-tl-filter="all" onclick="filterTimeline('all')">
+            All Roles (2)
+          </button>
+<button class="tl-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer" data-tl-filter="work" onclick="filterTimeline('work')">
+            Industry Work
+          </button>
+<button class="tl-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer" data-tl-filter="training" onclick="filterTimeline('training')">
+            Full Stack Training
+          </button>
+</div>
+</div>
+<div class="relative pl-6 sm:pl-8 border-l-2 border-brand-500/40 space-y-6">
+<!-- Experience Card 1: Senior Automation Engineer -->
+<article class="tl-card relative rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 sm:p-7 shadow-sm hover:border-brand-500/60 transition-all" data-tl-type="work">
+<span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-brand-600 ring-4 ring-slate-50 dark:ring-slatex-950"></span>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-2 pb-4 border-b border-slate-100 dark:border-slate-800/80">
+<div>
+<div class="flex flex-wrap items-center gap-2.5">
+<h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">SENIOR AUTOMATION ENGINEER</h3>
+<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
+                  Industry Experience
+                </span>
+</div>
+<p class="text-sm sm:text-base font-medium text-brand-600 dark:text-brand-400 mt-1">
+<i class="fa-solid fa-building mr-1.5"></i>Tracxn Technologies, Bengaluru, Karnataka, India
+              </p>
+</div>
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-mono font-semibold text-slate-700 dark:text-slate-300 self-start md:self-center">
+<i class="fa-regular fa-calendar text-brand-500"></i>
+<span>Aug–Oct 2026</span>
+</div>
+</div>
+<div class="mt-4 space-y-4">
+<p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+              Developed and automated operational workflows using <strong class="text-slate-900 dark:text-white">Google Apps Script</strong>, <strong class="text-slate-900 dark:text-white">Google Sheets</strong>, <strong class="text-slate-900 dark:text-white">Gmail</strong>, <strong class="text-slate-900 dark:text-white">DriveApp</strong>, <strong class="text-slate-900 dark:text-white">SpreadsheetApp</strong>, and <strong class="text-slate-900 dark:text-white">UrlFetchApp</strong>, reducing manual effort in data processing and reporting.
+            </p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800/60">Google Apps Script</span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800/60">SpreadsheetApp</span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800/60">DriveApp</span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800/60">UrlFetchApp</span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800/60">Google Sheets &amp; Gmail</span>
+</div>
+</div>
+</article>
+<!-- Experience Card 2: Full Stack Development Trainee -->
+<article class="tl-card relative rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 sm:p-7 shadow-sm hover:border-brand-500/60 transition-all" data-tl-type="training">
+<span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-indigo-500 ring-4 ring-slate-50 dark:ring-slatex-950"></span>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-2 pb-4 border-b border-slate-100 dark:border-slate-800/80">
+<div>
+<div class="flex flex-wrap items-center gap-2.5">
+<h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">FULL STACK DEVELOPMENT</h3>
+<span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-500/30">
+                  6-Month Training Program
+                </span>
+</div>
+<p class="text-sm sm:text-base font-medium text-brand-600 dark:text-brand-400 mt-1">
+<i class="fa-solid fa-laptop-code mr-1.5"></i>Kodnest, Bengaluru, Karnataka, India
+              </p>
+</div>
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-mono font-semibold text-slate-700 dark:text-slate-300 self-start md:self-center">
+<i class="fa-regular fa-calendar text-indigo-500"></i>
+<span>Nov 2025 – Jun 2026</span>
+</div>
+</div>
+<div class="mt-4 space-y-4">
+<p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+              Completed a six-month training program in <strong class="text-slate-900 dark:text-white">Java &amp; Python Full Stack Development</strong>, covering <strong class="text-slate-900 dark:text-white">Competitive Programming</strong>, <strong class="text-slate-900 dark:text-white">Web Development</strong>, <strong class="text-slate-900 dark:text-white">SQL</strong>, and <strong class="text-slate-900 dark:text-white">Testing</strong>, equipping learners for a versatile tech career.
+            </p>
+<div class="flex flex-wrap items-center justify-between gap-3">
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60">Java &amp; Python Full Stack</span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60">Competitive Programming</span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60">Web Development</span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-800/60">SQL &amp; Testing</span>
+</div>
+<button class="no-print inline-flex items-center gap-1.5 text-xs font-semibold text-brand-600 dark:text-brand-400 hover:underline cursor-pointer" onclick="openCertModal('kodnest')">
+<i class="fa-solid fa-certificate"></i> Inspect Original KodNest Certificate →
+              </button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- 3. INTERACTIVE ACADEMIC PROJECTS SHOWCASE -->
+<section class="scroll-mt-24 space-y-6" id="projects">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<span class="text-xs font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">02 // Engineering Builds</span>
+<h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Projects During Academics</h2>
+</div>
+<!-- Category Filter Tabs -->
+<div class="flex flex-wrap gap-2 no-print" id="project-filters">
+<button class="proj-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-brand-600 text-white shadow-sm transition-all cursor-pointer" data-proj-filter="all" onclick="filterProjects('all')">
+            All Projects (4)
+          </button>
+<button class="proj-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 transition-all cursor-pointer" data-proj-filter="AI &amp; ML" onclick="filterProjects('AI &amp; ML')">
+            AI &amp; ML
+          </button>
+<button class="proj-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 transition-all cursor-pointer" data-proj-filter="Web &amp; Chatbot" onclick="filterProjects('Web &amp; Chatbot')">
+            Web &amp; Chatbot
+          </button>
+<button class="proj-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 transition-all cursor-pointer" data-proj-filter="IoT &amp; Robotics" onclick="filterProjects('IoT &amp; Robotics')">
+            IoT &amp; Robotics
+          </button>
+</div>
+</div>
+<!-- Projects Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="projects-grid">
+<article class="group rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm hover:border-brand-500/70 hover:shadow-lg transition-all cursor-pointer flex flex-col justify-between" onclick="openProjectModal('stock-lstm')">
+<div class="space-y-4">
+<div class="flex items-start justify-between gap-3">
+<div class="w-11 h-11 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg shrink-0 group-hover:scale-110 transition-transform">
+<i class="fa-solid fa-chart-line"></i>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                  May 2025
+                </span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-brand-50 dark:bg-brand-950/70 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800/60">
+                  AI &amp; ML
+                </span>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors">
+                Social Media Analysis for Stock Market Prediction
+              </h3>
+<p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Prediction of stock market based on historical data from social media using a Long Short-Term Memory (LSTM) model, evaluating Accuracy, Precision, Recall, F1 Score, F1 Beta Score, RMSE, and MAE.
+              </p>
+</div>
+</div>
+<div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Python</span>
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">LSTM Model</span>
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Social Media Analytics</span>
+</div>
+<span class="text-xs font-semibold text-brand-600 dark:text-brand-400 inline-flex items-center gap-1 shrink-0">
+              Inspect <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+</span>
+</div>
+</article>
+<article class="group rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm hover:border-brand-500/70 hover:shadow-lg transition-all cursor-pointer flex flex-col justify-between" onclick="openProjectModal('billy-buddy')">
+<div class="space-y-4">
+<div class="flex items-start justify-between gap-3">
+<div class="w-11 h-11 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg shrink-0 group-hover:scale-110 transition-transform">
+<i class="fa-solid fa-shield-heart"></i>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                  January 2025
+                </span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-brand-50 dark:bg-brand-950/70 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800/60">
+                  Web &amp; Chatbot
+                </span>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors">
+                Billy-Buddy Against Cyber Bullying
+              </h3>
+<p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Design and deployment of a victim support chatbot leveraging machine learning technologies with an integrated option for registering complaints against online abuse.
+              </p>
+</div>
+</div>
+<div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Machine Learning</span>
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Chatbot Deployment</span>
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Python</span>
+</div>
+<span class="text-xs font-semibold text-brand-600 dark:text-brand-400 inline-flex items-center gap-1 shrink-0">
+              Inspect <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+</span>
+</div>
+</article>
+<article class="group rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm hover:border-brand-500/70 hover:shadow-lg transition-all cursor-pointer flex flex-col justify-between" onclick="openProjectModal('gesture-robot')">
+<div class="space-y-4">
+<div class="flex items-start justify-between gap-3">
+<div class="w-11 h-11 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg shrink-0 group-hover:scale-110 transition-transform">
+<i class="fa-solid fa-hand-sparkles"></i>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                  January 2023
+                </span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-brand-50 dark:bg-brand-950/70 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800/60">
+                  IoT &amp; Robotics
+                </span>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors">
+                Robotic Car with Gesture Control
+              </h3>
+<p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Hand-gesture-controlled robot using accelerometers, gyroscopes, and microcontrollers to interpret hand movements without remote controls or smartphones.
+              </p>
+</div>
+</div>
+<div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Accelerometers</span>
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Gyroscopes</span>
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Microcontrollers</span>
+</div>
+<span class="text-xs font-semibold text-brand-600 dark:text-brand-400 inline-flex items-center gap-1 shrink-0">
+              Inspect <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+</span>
+</div>
+</article>
+<article class="group rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm hover:border-brand-500/70 hover:shadow-lg transition-all cursor-pointer flex flex-col justify-between" onclick="openProjectModal('plant-watering')">
+<div class="space-y-4">
+<div class="flex items-start justify-between gap-3">
+<div class="w-11 h-11 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg shrink-0 group-hover:scale-110 transition-transform">
+<i class="fa-solid fa-seedling"></i>
+</div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-1 rounded-lg text-xs font-mono font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                  June 2022
+                </span>
+<span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-brand-50 dark:bg-brand-950/70 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800/60">
+                  IoT &amp; Robotics
+                </span>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors">
+                Automatic Plant Watering System
+              </h3>
+<p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Automated plant watering device utilizing soil moisture sensors, a water reservoir, and programmed delivery based on soil moisture, time, or environmental conditions.
+              </p>
+</div>
+</div>
+<div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2">
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Soil Moisture Sensors</span>
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Water Reservoir Control</span>
+<span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">Microcontroller Automation</span>
+</div>
+<span class="text-xs font-semibold text-brand-600 dark:text-brand-400 inline-flex items-center gap-1 shrink-0">
+              Inspect <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+</span>
+</div>
+</article>
+</div>
+</section>
+<!-- 4. ORIGINAL CERTIFICATES VAULT -->
+<section class="scroll-mt-24 space-y-6" id="certificates">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+<div>
+<span class="text-xs font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">03 // Original Verified Documents</span>
+<h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Original Certificates Vault</h2>
+<p class="text-sm text-slate-600 dark:text-slate-400 mt-1">
+            Interactive framed previews of your 4 original certificates. Click any document to open the full-resolution Lightbox Viewer, or attach your local PDF/JPG file (auto-saved across page reloads).
+          </p>
+</div>
+<div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 text-xs font-mono font-semibold self-start">
+<i class="fa-solid fa-shield-check"></i>
+<span>4 Original Certificates</span>
+</div>
+</div>
+<!-- 4 Framed Original Certificate Document Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="certificates-grid">
+<article class="group rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-4 sm:p-5 shadow-sm hover:border-brand-500 hover:shadow-xl transition-all flex flex-col justify-between gap-4">
+<div class="cursor-pointer transition-transform duration-300 group-hover:scale-[1.01]" onclick="openCertModal('kodnest')" title="Click to inspect full-size certificate">
+<div class="relative bg-white text-slate-900 border-2 border-slate-300 rounded-xl shadow-inner overflow-hidden p-4 sm:p-5">
+<div class="absolute top-0 right-0 w-24 h-24 bg-amber-400/15 rounded-bl-full pointer-events-none"></div>
+<div class="flex items-start justify-between gap-3 border-b border-slate-200 pb-3">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-2 border-slate-900 flex items-center justify-center bg-white shrink-0 shadow-sm">
+<div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-slate-950 flex items-center justify-center">
+<span class="text-amber-400 font-extrabold text-base sm:text-lg">K</span>
+</div>
+</div>
+<div>
+<div class="text-[10px] font-mono font-bold tracking-widest uppercase text-slate-500">KODNEST CERTIFIED</div>
+<div class="text-xs sm:text-sm font-extrabold tracking-wider uppercase text-slate-900">COURSE CERTIFICATE</div>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-amber-400/20 text-amber-900 border border-amber-400/50 font-mono text-[10px] font-bold">
+                VERIFIED
+              </span>
+</div>
+<div class="py-3 sm:py-5 space-y-1.5 sm:space-y-2.5">
+<h4 class="font-serifCert font-bold text-slate-900 text-base sm:text-lg">Full Stack Development</h4>
+<div class="text-[10px] font-mono uppercase tracking-widest text-slate-500">ISSUED TO</div>
+<div class="font-bold text-amber-600 tracking-wide text-lg sm:text-xl">Suheal I S</div>
+<p class="text-slate-700 text-[11px] leading-snug line-clamp-3">Completed a six-month training program in Java &amp; Python Full Stack Development, covering Competitive Programming, Web Development, SQL, and Testing, equipping learners for a versatile tech career.</p>
+</div>
+<div class="pt-3 border-t border-slate-200 flex flex-wrap items-end justify-between gap-2 text-[10px] sm:text-xs font-mono">
+<div>
+<div class="font-serifCert italic text-slate-800 text-sm sm:text-base">Akash</div>
+<div class="font-bold text-slate-900">KodNest</div>
+<div class="text-slate-500 text-[10px]">CEO &amp; Co-Founder, KodNest</div>
+</div>
+<div class="text-right space-y-0.5">
+<div class="text-slate-600">Issued on <strong class="text-slate-900">June 14, 2026</strong></div>
+<div class="text-slate-500 text-[9px] sm:text-[11px] break-all">ID: 276ec340-2ab1-4ebe-b7f8-9386fb679c23</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 dark:border-slate-800/80">
+<div class="min-w-0">
+<div class="text-xs font-bold text-slate-900 dark:text-white truncate">Full Stack Development</div>
+<div class="text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">KOD6OTV37-Suheal I S.pdf</div>
+</div>
+<div class="flex items-center gap-2 shrink-0 no-print">
+<button class="px-2.5 py-1.5 rounded-xl text-[11px] font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer" onclick="triggerCertFileUpload('kodnest')" title="Attach your local PDF or image copy (persisted across reloads)" type="button">
+<i class="fa-solid fa-paperclip text-brand-500 mr-1"></i>Attach File
+              </button>
+<button class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-brand-600 hover:bg-brand-500 text-white shadow-sm transition-colors cursor-pointer" onclick="openCertModal('kodnest')" type="button">
+<i class="fa-solid fa-expand mr-1"></i>View Full
+              </button>
+</div>
+</div>
+</article>
+<article class="group rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-4 sm:p-5 shadow-sm hover:border-brand-500 hover:shadow-xl transition-all flex flex-col justify-between gap-4">
+<div class="cursor-pointer transition-transform duration-300 group-hover:scale-[1.01]" onclick="openCertModal('simplilearn-js')" title="Click to inspect full-size certificate">
+<div class="relative bg-slate-50 text-slate-900 border-2 border-blue-900/30 rounded-xl shadow-inner overflow-hidden flex">
+<div class="w-14 sm:w-20 bg-[#102a54] border-r-2 border-amber-400 flex flex-col items-center justify-between py-4 shrink-0 relative">
+<div class="w-full h-1 bg-amber-400/60"></div>
+<div class="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-amber-400 p-1 shadow-md flex items-center justify-center">
+<div class="w-full h-full rounded-full bg-white border-2 border-[#102a54] flex items-center justify-center gap-0.5">
+<span class="w-1 h-4 bg-amber-500 rounded-full"></span>
+<span class="w-1 h-5 bg-amber-500 rounded-full"></span>
+<span class="w-1 h-4 bg-sky-500 rounded-full"></span>
+</div>
+</div>
+<div class="w-full h-1 bg-amber-400/60"></div>
+</div>
+<div class="flex-1 p-4 sm:p-5 relative flex flex-col justify-between">
+<div class="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-amber-500"></div>
+<div class="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-amber-500"></div>
+<div>
+<div class="flex items-center gap-1.5 text-xs sm:text-sm font-extrabold">
+<span class="text-[#102a54]">simplilearn</span>
+<span class="text-sky-600">Skill<span class="text-amber-500">UP</span></span>
+</div>
+<div class="mt-2 text-[10px] sm:text-xs font-bold tracking-widest uppercase text-slate-600">CERTIFICATE OF COMPLETION</div>
+<div class="mt-1 font-extrabold text-[#102a54] tracking-wide text-lg sm:text-xl">SUHEAL I S</div>
+<p class="mt-1 text-slate-600 text-[11px] leading-snug line-clamp-3">
+                  has successfully completed the online course: <strong class="text-slate-900">JavaScript for Beginners</strong>
+</p>
+</div>
+<div class="mt-3 pt-2.5 border-t border-slate-200 flex items-end justify-between gap-2 text-[10px] sm:text-xs">
+<div>
+<div class="font-bold text-slate-800">29th Apr 2024</div>
+<div class="font-mono text-slate-500 text-[10px]">Certificate code: 5096892</div>
+</div>
+<div class="text-right">
+<div class="font-serifCert italic text-slate-800 text-sm">Krishna Kumar</div>
+<div class="text-[10px] text-slate-600 font-semibold">CEO, Simplilearn</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 dark:border-slate-800/80">
+<div class="min-w-0">
+<div class="text-xs font-bold text-slate-900 dark:text-white truncate">JavaScript for Beginners</div>
+<div class="text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">JavaScript_for_Beginners.pdf</div>
+</div>
+<div class="flex items-center gap-2 shrink-0 no-print">
+<button class="px-2.5 py-1.5 rounded-xl text-[11px] font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer" onclick="triggerCertFileUpload('simplilearn-js')" title="Attach your local PDF or image copy (persisted across reloads)" type="button">
+<i class="fa-solid fa-paperclip text-brand-500 mr-1"></i>Attach File
+              </button>
+<button class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-brand-600 hover:bg-brand-500 text-white shadow-sm transition-colors cursor-pointer" onclick="openCertModal('simplilearn-js')" type="button">
+<i class="fa-solid fa-expand mr-1"></i>View Full
+              </button>
+</div>
+</div>
+</article>
+<article class="group rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-4 sm:p-5 shadow-sm hover:border-brand-500 hover:shadow-xl transition-all flex flex-col justify-between gap-4">
+<div class="cursor-pointer transition-transform duration-300 group-hover:scale-[1.01]" onclick="openCertModal('teachnook-web')" title="Click to inspect full-size certificate">
+<div class="relative bg-[#f4f6fa] text-slate-900 border-2 border-slate-300 rounded-xl shadow-inner overflow-hidden p-4 sm:p-5">
+<div class="flex items-start justify-between gap-3 border-b border-slate-300 pb-3">
+<div class="flex items-center gap-2.5">
+<div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-slate-300 border-2 border-slate-700 flex items-center justify-center shrink-0">
+<i class="fa-solid fa-star text-slate-900 text-sm sm:text-base"></i>
+</div>
+<div>
+<div class="font-extrabold text-slate-900 text-xs sm:text-sm tracking-tight">Teachnook</div>
+<div class="text-[9px] font-mono uppercase text-slate-500">STARTING POINT FOR YOUR CAREER PATH</div>
+</div>
+</div>
+<div class="text-right">
+<div class="text-[9px] font-mono uppercase text-slate-500">THE TECHNO MANAGEMENT FEST</div>
+<div class="font-extrabold text-indigo-950 text-xs sm:text-sm">WISSENAIRE</div>
+<div class="text-[10px] font-bold text-slate-700">IIT BHUBANESWAR</div>
+</div>
+</div>
+<div class="py-3 sm:py-4 space-y-1.5">
+<div class="text-xs sm:text-sm font-serifCert font-bold text-slate-800">Certificate of Course Completion</div>
+<div class="font-extrabold text-indigo-950 text-lg sm:text-xl">Suheal I.S</div>
+<p class="text-slate-700 text-[11px] leading-snug line-clamp-3">
+                has successfully completed <strong class="text-slate-900">Web Development</strong> with Teachnook from <strong>01/08/2023</strong> to <strong>30/09/2023</strong>.
+              </p>
+</div>
+<div class="pt-2.5 border-t border-slate-300 flex flex-wrap items-center justify-between gap-2 text-[10px] sm:text-xs font-mono">
+<div class="bg-white px-2.5 py-1 rounded border border-slate-300">
+<span class="text-slate-500">Certificate ID:</span> <strong class="text-slate-900">TNINTC23-7094</strong>
+</div>
+<div class="text-slate-600">Date: <strong class="text-slate-900">12/10/2023</strong></div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 dark:border-slate-800/80">
+<div class="min-w-0">
+<div class="text-xs font-bold text-slate-900 dark:text-white truncate">Web Development</div>
+<div class="text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">Teachnook COURSE Completion Certificate _ Suheal I.S.pdf</div>
+</div>
+<div class="flex items-center gap-2 shrink-0 no-print">
+<button class="px-2.5 py-1.5 rounded-xl text-[11px] font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer" onclick="triggerCertFileUpload('teachnook-web')" title="Attach your local PDF or image copy (persisted across reloads)" type="button">
+<i class="fa-solid fa-paperclip text-brand-500 mr-1"></i>Attach File
+              </button>
+<button class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-brand-600 hover:bg-brand-500 text-white shadow-sm transition-colors cursor-pointer" onclick="openCertModal('teachnook-web')" type="button">
+<i class="fa-solid fa-expand mr-1"></i>View Full
+              </button>
+</div>
+</div>
+</article>
+<article class="group rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-4 sm:p-5 shadow-sm hover:border-brand-500 hover:shadow-xl transition-all flex flex-col justify-between gap-4">
+<div class="cursor-pointer transition-transform duration-300 group-hover:scale-[1.01]" onclick="openCertModal('simplilearn-ml')" title="Click to inspect full-size certificate">
+<div class="relative bg-white text-slate-900 border-2 border-sky-700/30 rounded-xl shadow-inner overflow-hidden p-4 sm:p-5">
+<div class="flex items-center justify-between border-b border-slate-200 pb-3">
+<div>
+<div class="text-base sm:text-lg font-extrabold tracking-tight text-sky-600">
+                Skill<span class="text-amber-500">UP</span>
+</div>
+<div class="text-[10px] text-slate-500 font-medium">by Simplilearn</div>
+</div>
+<span class="px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-800 border border-sky-200 font-mono text-[10px] font-bold">
+              CODE: 3979556
+            </span>
+</div>
+<div class="py-3 sm:py-4 space-y-1.5">
+<div class="text-xs sm:text-sm font-serifCert font-bold text-slate-700">Declaration of Completion</div>
+<div class="font-extrabold text-slate-900 tracking-wide text-lg sm:text-xl">SUHEAL I.S</div>
+<p class="text-slate-600 text-[11px] leading-snug line-clamp-3">
+              has successfully completed the online course: <strong class="text-sky-700">Machine Learning</strong>
+</p>
+</div>
+<div class="pt-2.5 border-t border-slate-200 flex items-end justify-between text-[10px] sm:text-xs">
+<div>
+<div class="font-bold text-slate-800">02nd Dec 2022</div>
+<div class="font-mono text-slate-500 text-[10px]">Certificate code: 3979556</div>
+</div>
+<div class="text-right">
+<div class="font-serifCert italic text-slate-800 text-sm">Krishna Kumar</div>
+<div class="text-[10px] text-slate-600 font-semibold">CEO, Simplilearn</div>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 dark:border-slate-800/80">
+<div class="min-w-0">
+<div class="text-xs font-bold text-slate-900 dark:text-white truncate">Machine Learning</div>
+<div class="text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">Machine_Learning.pdf</div>
+</div>
+<div class="flex items-center gap-2 shrink-0 no-print">
+<button class="px-2.5 py-1.5 rounded-xl text-[11px] font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer" onclick="triggerCertFileUpload('simplilearn-ml')" title="Attach your local PDF or image copy (persisted across reloads)" type="button">
+<i class="fa-solid fa-paperclip text-brand-500 mr-1"></i>Attach File
+              </button>
+<button class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-brand-600 hover:bg-brand-500 text-white shadow-sm transition-colors cursor-pointer" onclick="openCertModal('simplilearn-ml')" type="button">
+<i class="fa-solid fa-expand mr-1"></i>View Full
+              </button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- 5. SKILLS, HANDS-ON TOOLS & KEY COMPETENCIES MATRIX -->
+<section class="scroll-mt-24 space-y-6" id="skills">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+<div>
+<span class="text-xs font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">04 // Technical &amp; Behavioral Stack</span>
+<h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Skills, Hands-On Tools &amp; Key Competencies</h2>
+</div>
+<!-- Live Search & Category Filter -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 no-print">
+<div class="relative">
+<i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+<input class="w-full sm:w-64 pl-9 pr-4 py-2 rounded-xl text-xs sm:text-sm bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-500" id="skill-search" oninput="renderSkillsMatrix()" placeholder="Search tool, skill, or competency..." type="text"/>
+</div>
+<div class="inline-flex p-1 rounded-xl bg-slate-200/70 dark:bg-slate-900 border border-slate-300/60 dark:border-slate-800">
+<button class="skill-tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-brand-600 text-slate-900 dark:text-white shadow-sm transition-all cursor-pointer" data-skill-tab="all" onclick="setSkillTab('all')">
+              All
+            </button>
+<button class="skill-tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer" data-skill-tab="tools" onclick="setSkillTab('tools')">
+              Tools &amp; Tech
+            </button>
+<button class="skill-tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer" data-skill-tab="skills" onclick="setSkillTab('skills')">
+              Core Skills
+            </button>
+<button class="skill-tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer" data-skill-tab="competencies" onclick="setSkillTab('competencies')">
+              Competencies
+            </button>
+</div>
+</div>
+</div>
+<!-- Dynamic Skills Matrix Containers -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6" id="skills-matrix-container">
+<div class="rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm space-y-4">
+<div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800/80 pb-3">
+<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
+<span class="w-8 h-8 rounded-lg bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center text-sm">
+<i class="fa-solid fa-screwdriver-wrench"></i>
+</span>
+              Hand on Tools &amp; Tech
+            </h3>
+<span class="px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+              18
+            </span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Google Workspace</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Cloud Suite</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Google Apps Script</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Automation</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>DriveApp</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Workspace API</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>SpreadsheetApp</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Workspace API</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>UrlFetchApp</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• API Fetch</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Wireshark</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Packet Analysis</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Neo-Trace Pro</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Network Trace</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Net Scan Tools Pro</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Network Diagnostics</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Visual Studio Code</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• IDE</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Collab</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• ML Notebooks</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Matlab</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Scientific Computing</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Eclipse IDE</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Java IDE</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>MS - Excel</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Data &amp; Reporting</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Power Point</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Presentations</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Outlook</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Enterprise Mail</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>MS Teams</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Collaboration</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Java &amp; Python</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Full Stack</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>SQL &amp; Web Dev</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Database &amp; Web</span>
+</span>
+</div>
+</div>
+<div class="rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm space-y-4">
+<div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800/80 pb-3">
+<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
+<span class="w-8 h-8 rounded-lg bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center text-sm">
+<i class="fa-solid fa-users-gear"></i>
+</span>
+              Skills
+            </h3>
+<span class="px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+              9
+            </span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Interpersonal skills</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Communication</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Team Management</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Leadership</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Problem-solving skills</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Analytical</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Consistency</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Execution</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Attention to Accuracy</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Quality</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Responsiveness</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Agile</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Risk Management</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Governance</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Pro-Active</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Initiative</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Leadership</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Captaincy</span>
+</span>
+</div>
+</div>
+<div class="rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm space-y-4">
+<div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800/80 pb-3">
+<h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
+<span class="w-8 h-8 rounded-lg bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center text-sm">
+<i class="fa-solid fa-bolt"></i>
+</span>
+              Key Competencies
+            </h3>
+<span class="px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+              15
+            </span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Accountability</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Ownership</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Agility</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Adaptability</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Attention to accuracy</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Precision</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Confidentiality</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Trust</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Empathy</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Teamwork</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Initiatives</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Drive</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Pro-active</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Forward-Looking</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Consistency</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Reliability</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Customer focused</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Client Value</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Lateral Thinking</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Innovation</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Simplify</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Clarity</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Responsiveness</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Speed</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Detail Oriented</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Thoroughness</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Interpersonal skills (Cross functionality)</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Cross-Functional</span>
+</span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+<span>Role play/Situational Leadership</span>
+<span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">• Situational Lead</span>
+</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. EDUCATION, ACHIEVEMENTS & INTERESTS -->
+<section class="scroll-mt-24 space-y-6" id="education">
+<div>
+<span class="text-xs font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">05 // Academic &amp; Leadership Pedigree</span>
+<h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white mt-1">Education, Achievements &amp; Interests</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Educational Qualification Cards (7 cols) -->
+<div class="lg:col-span-7 rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm space-y-5">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
+<span class="w-8 h-8 rounded-lg bg-brand-500/15 text-brand-600 dark:text-brand-400 flex items-center justify-center">
+<i class="fa-solid fa-graduation-cap"></i>
+</span>
+              Educational Qualification
+            </h3>
+<span class="text-xs font-mono text-slate-500 dark:text-slate-400">2019 – 2025</span>
+</div>
+<div class="space-y-4">
+<!-- B.Tech (Normal unhighlighted CGPA styling matching 12th & 10th grades) -->
+<div class="p-4 rounded-xl bg-slate-50 dark:bg-slatex-950/70 border border-slate-200/80 dark:border-slate-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div>
+<span class="inline-block px-2.5 py-0.5 rounded-md text-[11px] font-mono font-semibold bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 mb-1">
+                  2025 • B.Tech Degree
+                </span>
+<h4 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">
+                  B.Tech Computer Science and Technology (spl. AI &amp; ML)
+                </h4>
+<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-0.5">
+                  PU School of Computer Science Engineering, Bengaluru — Presidency University
+                </p>
+</div>
+<div class="shrink-0 sm:text-right">
+<div class="inline-flex sm:flex-col items-center sm:items-end gap-1.5 sm:gap-0 px-3 py-1.5 rounded-xl bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-white">
+<span class="text-xs font-mono text-slate-500 dark:text-slate-400">CGPA</span>
+<span class="text-base font-extrabold">6.91</span>
+</div>
+</div>
+</div>
+<!-- 12th Grade -->
+<div class="p-4 rounded-xl bg-slate-50 dark:bg-slatex-950/70 border border-slate-200/80 dark:border-slate-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div>
+<span class="inline-block px-2.5 py-0.5 rounded-md text-[11px] font-mono font-semibold bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 mb-1">
+                  2021 • Senior Secondary (12th)
+                </span>
+<h4 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">
+                  12th — Karnataka State Board
+                </h4>
+<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-0.5">
+                  SPSM PU College
+                </p>
+</div>
+<div class="shrink-0 sm:text-right">
+<div class="inline-flex sm:flex-col items-center sm:items-end gap-1.5 sm:gap-0 px-3 py-1.5 rounded-xl bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-white">
+<span class="text-xs font-mono text-slate-500 dark:text-slate-400">Percentage</span>
+<span class="text-base font-extrabold">74%</span>
+</div>
+</div>
+</div>
+<!-- 10th Grade -->
+<div class="p-4 rounded-xl bg-slate-50 dark:bg-slatex-950/70 border border-slate-200/80 dark:border-slate-800/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div>
+<span class="inline-block px-2.5 py-0.5 rounded-md text-[11px] font-mono font-semibold bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 mb-1">
+                  2019 • Secondary School (10th)
+                </span>
+<h4 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">
+                  10th — CBSE
+                </h4>
+<p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mt-0.5">
+                  SPSM CBSE School
+                </p>
+</div>
+<div class="shrink-0 sm:text-right">
+<div class="inline-flex sm:flex-col items-center sm:items-end gap-1.5 sm:gap-0 px-3 py-1.5 rounded-xl bg-slate-200 dark:bg-slate-800 text-slate-900 dark:text-white">
+<span class="text-xs font-mono text-slate-500 dark:text-slate-400">Percentage</span>
+<span class="text-base font-extrabold">75.5%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Achievements & Interests Column (5 cols) -->
+<div class="lg:col-span-5 space-y-6">
+<!-- Achievements Card -->
+<div class="rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm space-y-4">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
+<span class="w-8 h-8 rounded-lg bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+<i class="fa-solid fa-trophy"></i>
+</span>
+              Achievements &amp; Leadership
+            </h3>
+<ul class="space-y-3 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+<li class="flex items-start gap-3">
+<i class="fa-solid fa-microphone-lines text-indigo-500 mt-1 shrink-0"></i>
+<span>Represented my school in a debate competition organized by <strong>Vijay Karnataka News Paper</strong>.</span>
+</li>
+<li class="flex items-start gap-3">
+<i class="fa-solid fa-medal text-amber-500 mt-1 shrink-0"></i>
+<span><strong>Runners up</strong> in CBSE State Level Volleyball Tournament 2019.</span>
+</li>
+<li class="flex items-start gap-3">
+<i class="fa-solid fa-people-group text-brand-500 mt-1 shrink-0"></i>
+<span>Played district level cricket and <strong>captained the squad</strong>.</span>
+</li>
+<li class="flex items-start gap-3">
+<i class="fa-solid fa-futbol text-emerald-500 mt-1 shrink-0"></i>
+<span>Played inter university football tournament and <strong>captained the squad</strong>.</span>
+</li>
+<li class="flex items-start gap-3">
+<i class="fa-solid fa-flask text-cyan-500 mt-1 shrink-0"></i>
+<span>Represented School in <strong>District Science Exhibition</strong> held in SPSM School.</span>
+</li>
+</ul>
+</div>
+<!-- Interests Card -->
+<div class="rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm space-y-4">
+<h3 class="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
+<span class="w-8 h-8 rounded-lg bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+<i class="fa-solid fa-compass"></i>
+</span>
+              Interests
+            </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm font-medium">
+<div class="p-3 rounded-xl bg-slate-50 dark:bg-slatex-950/70 border border-slate-200/70 dark:border-slate-800 flex items-center gap-2.5">
+<i class="fa-solid fa-brain text-brand-500"></i>
+<span>Artificial Intelligence</span>
+</div>
+<div class="p-3 rounded-xl bg-slate-50 dark:bg-slatex-950/70 border border-slate-200/70 dark:border-slate-800 flex items-center gap-2.5">
+<i class="fa-solid fa-robot text-indigo-500"></i>
+<span>Machine Learning</span>
+</div>
+<div class="p-3 rounded-xl bg-slate-50 dark:bg-slatex-950/70 border border-slate-200/70 dark:border-slate-800 flex items-center gap-2.5">
+<i class="fa-solid fa-code-branch text-emerald-500"></i>
+<span>Team-Based Software Projects</span>
+</div>
+<div class="p-3 rounded-xl bg-slate-50 dark:bg-slatex-950/70 border border-slate-200/70 dark:border-slate-800 flex items-center gap-2.5">
+<i class="fa-solid fa-microchip text-cyan-500"></i>
+<span>Learning Emerging Technologies</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 7. DECLARATION FOOTER & DIRECT GMAIL RECRUITER CTA -->
+<footer class="mt-16 border-t border-slate-200/90 dark:border-slate-800/90 bg-white dark:bg-slatex-900/70">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-6">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 p-6 rounded-2xl bg-slate-50 dark:bg-slatex-950/80 border border-slate-200/80 dark:border-slate-800/80">
+<div class="space-y-1.5 max-w-2xl">
+<span class="text-xs font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">Declaration</span>
+<p class="text-sm text-slate-600 dark:text-slate-300 italic">
+            “I do here by declare that the above information furnished is true and correct to the best of my knowledge and belief.”
+          </p>
+<p class="text-sm font-bold text-slate-900 dark:text-white pt-1">
+            — Suheal I S
+          </p>
+</div>
+<div class="flex flex-wrap items-center gap-3 no-print">
+<button class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-brand-600 hover:bg-brand-500 text-white shadow-md shadow-brand-600/25 transition-all cursor-pointer inline-flex items-center gap-2" onclick="openContactDrawer()">
+<i class="fa-brands fa-google"></i>
+<span>Message Suheal I S</span>
+</button>
+<button class="px-4 py-2.5 rounded-xl text-sm font-medium bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-brand-500 transition-all cursor-pointer" onclick="copyPortfolioLink()">
+<i class="fa-solid fa-share-nodes mr-1.5 text-brand-500"></i>Share Portfolio
+          </button>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400 font-mono">
+<div>© 2026 Suheal I S • Digital Portfolio &amp; Interactive CV</div>
+<div>URL: <span class="text-brand-600 dark:text-brand-400">https://suheal-is.dev/suheal-is-portfolio</span></div>
+</div>
+</div>
+</footer>
+<!-- PROJECT DETAIL MODAL -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/75 backdrop-blur-sm" id="project-modal" onclick="if(event.target===this) closeProjectModal()">
+<div class="w-full max-w-2xl rounded-3xl bg-white dark:bg-slatex-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
+<div id="project-modal-content"></div>
+</div>
+</div>
+<!-- FULL-SIZE ORIGINAL CERTIFICATE LIGHTBOX MODAL -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6 bg-slate-950/85 backdrop-blur-md overflow-y-auto" id="cert-modal" onclick="if(event.target===this) closeCertModal()">
+<div class="w-full max-w-4xl my-auto rounded-3xl bg-white dark:bg-slatex-900 border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden">
+<div id="cert-modal-content"></div>
+</div>
+</div>
+<!-- INTERACTIVE RECRUITER GMAIL COMPOSE DRAWER ("Message Suheal I S") -->
+<div class="fixed inset-0 z-50 justify-end bg-slate-950/70 backdrop-blur-sm hidden" id="contact-drawer" onclick="if(event.target===this) closeContactDrawer()">
+<div class="w-full max-w-md h-full bg-white dark:bg-slatex-900 border-l border-slate-200 dark:border-slate-800 p-6 sm:p-8 flex flex-col justify-between overflow-y-auto shadow-2xl">
+<div class="space-y-5">
+<div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-4">
+<div>
+<span class="text-xs font-mono text-rose-500 font-semibold flex items-center gap-1.5">
+<i class="fa-brands fa-google"></i> DIRECT GMAIL COMPOSE
+            </span>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mt-0.5">Message Suheal I S</h3>
+</div>
+<button class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-900 dark:hover:text-white cursor-pointer" onclick="closeContactDrawer()">
+<i class="fa-solid fa-xmark"></i>
+</button>
+</div>
+<!-- Quick Contact Summary + Instant 1-Click Blank Gmail Compose -->
+<div class="p-4 rounded-2xl bg-slate-50 dark:bg-slatex-950/80 border border-slate-200 dark:border-slate-800 space-y-2.5 text-xs sm:text-sm">
+<div class="flex items-center justify-between gap-2">
+<span class="text-slate-500">Gmail:</span>
+<a class="font-mono font-semibold text-brand-600 dark:text-brand-400 hover:underline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=suheal2003@gmail.com&amp;su=Job%20Opportunity%20%E2%80%94%20Suheal%20I%20S" rel="noopener noreferrer" target="_blank">
+              suheal2003@gmail.com
+            </a>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-slate-500">Mobile:</span>
+<span class="font-mono font-semibold text-slate-900 dark:text-white">+91 6361762590</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="text-slate-500">Location:</span>
+<span class="font-semibold text-slate-900 dark:text-white">Bengaluru, Karnataka, India</span>
+</div>
+</div>
+<!-- Interactive Recruiter Gmail Message Builder -->
+<form class="space-y-3.5" id="recruiter-form" onsubmit="handleGmailSubmit(event)">
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1">Your Name *</label>
+<input class="w-full px-3.5 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slatex-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500" id="rec-name" placeholder="e.g., Priya Sharma" required="" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1">Company / Role *</label>
+<input class="w-full px-3.5 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slatex-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500" id="rec-role" placeholder="e.g., Tracxn / Full Stack &amp; Automation Engineer" required="" type="text"/>
+</div>
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1">Subject *</label>
+<input class="w-full px-3.5 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slatex-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500" id="rec-subject" required="" type="text" value="Interview Opportunity — Suheal I S"/>
+</div>
+<div>
+<label class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-1">Message *</label>
+<textarea class="w-full px-3.5 py-2 rounded-xl text-sm bg-slate-50 dark:bg-slatex-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-brand-500" id="rec-msg" placeholder="Hi Suheal, we reviewed your digital portfolio and would love to discuss an opportunity with you..." required="" rows="3"></textarea>
+</div>
+<button class="w-full py-3 rounded-xl text-sm font-semibold bg-rose-600 hover:bg-rose-500 text-white shadow-lg shadow-rose-600/25 transition-all cursor-pointer flex items-center justify-center gap-2" type="submit">
+<i class="fa-brands fa-google"></i>
+<span>Send via Gmail</span>
+</button>
+<div class="grid grid-cols-2 gap-2 pt-1">
+<button class="py-2 px-3 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 cursor-pointer flex items-center justify-center gap-1.5" onclick="copyFormattedInquiry()" type="button">
+<i class="fa-regular fa-copy text-brand-500"></i>
+<span>Copy Message</span>
+</button>
+<button class="py-2 px-3 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 cursor-pointer flex items-center justify-center gap-1.5" onclick="copyText('suheal2003@gmail.com', 'Gmail address')" type="button">
+<i class="fa-solid fa-at text-rose-500"></i>
+<span>Copy Gmail ID</span>
+</button>
+</div>
+</form>
+</div>
+<div class="pt-5 border-t border-slate-200 dark:border-slate-800 text-xs text-slate-500 text-center">
+        Opens <strong>mail.google.com</strong> directly in a new browser tab (bypasses Outlook completely).
+      </div>
+</div>
+</div>
+<!-- JAVASCRIPT APPLICATION LOGIC -->
+<script>
+    // =========================================================================
+    // 1. PERSISTENT STORAGE ENGINE (IndexedDB + localStorage Fallback)
+    // =========================================================================
+    const DB_NAME = 'SuhealPortfolioDB';
+    const STORE_NAME = 'assets';
+    let savedPhotoDataUrl = null;
+    const savedCertFilesMap = {};
+
+    function openPortfolioDB() {
+      return new Promise((resolve, reject) => {
+        if (!window.indexedDB) {
+          reject(new Error('IndexedDB unavailable'));
+          return;
+        }
+        const request = indexedDB.open(DB_NAME, 1);
+        request.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains(STORE_NAME)) {
+            db.createObjectStore(STORE_NAME);
+          }
+        };
+        request.onsuccess = (e) => resolve(e.target.result);
+        request.onerror = (e) => reject(e.target.error);
+      });
+    }
+
+    async function saveAssetPersistent(key, value) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch (e) {}
+      try {
+        const db = await openPortfolioDB();
+        const tx = db.transaction(STORE_NAME, 'readwrite');
+        tx.objectStore(STORE_NAME).put(value, key);
+      } catch (e) {}
+    }
+
+    async function loadAssetPersistent(key) {
+      try {
+        const db = await openPortfolioDB();
+        const val = await new Promise((resolve) => {
+          const tx = db.transaction(STORE_NAME, 'readonly');
+          const req = tx.objectStore(STORE_NAME).get(key);
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => resolve(null);
+        });
+        if (val !== undefined && val !== null) return val;
+      } catch (e) {}
+      try {
+        const raw = localStorage.getItem(key);
+        return raw ? JSON.parse(raw) : null;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    async function deleteAssetPersistent(key) {
+      try { localStorage.removeItem(key); } catch (e) {}
+      try {
+        const db = await openPortfolioDB();
+        const tx = db.transaction(STORE_NAME, 'readwrite');
+        tx.objectStore(STORE_NAME).delete(key);
+      } catch (e) {}
+    }
+
+    // =========================================================================
+    // 2. PORTRAIT PHOTO CHAIN, DRAG-AND-DROP & PERSISTENCE
+    // =========================================================================
+    let photoAttemptStage = 0;
+
+    function getStudioPortraitFallbackDataURI() {
+      const svgPortrait = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 340" width="300" height="340">
+          <defs>
+            <linearGradient id="blazerGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#172038"/>
+              <stop offset="50%" stop-color="#0f172a"/>
+              <stop offset="100%" stop-color="#1e293b"/>
+            </linearGradient>
+            <linearGradient id="skinGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f1c5a8"/>
+              <stop offset="100%" stop-color="#e0aa87"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="340" fill="#ffffff"/>
+          <path d="M24 340 C26 268, 65 245, 108 236 L150 326 L192 236 C235 245, 274 268, 276 340 Z" fill="url(#blazerGrad)"/>
+          <path d="M108 236 L132 288 L150 326 L112 296 L96 244 Z" fill="#1e293b"/>
+          <path d="M192 236 L168 288 L150 326 L188 296 L204 244 Z" fill="#1e293b"/>
+          <path d="M112 236 Q150 258 188 236 L150 322 Z" fill="#f8fafc"/>
+          <path d="M114 236 Q150 252 186 236" fill="none" stroke="#cbd5e1" stroke-width="3"/>
+          <rect x="128" y="192" width="44" height="52" rx="16" fill="url(#skinGrad)"/>
+          <ellipse cx="101" cy="146" rx="8" ry="15" fill="#e5b08e"/>
+          <ellipse cx="199" cy="146" rx="8" ry="15" fill="#e5b08e"/>
+          <path d="M103 116 C103 78, 197 78, 197 116 L195 162 C193 192, 172 208, 150 208 C128 208, 107 192, 105 162 Z" fill="url(#skinGrad)"/>
+          <path d="M105 154 C106 188, 126 208, 150 208 C174 208, 194 188, 195 154 L191 154 C188 181, 171 196, 150 196 C129 196, 112 181, 109 154 Z" fill="#1f242d" opacity="0.88"/>
+          <path d="M131 172 Q150 164 169 172 Q166 177 150 174 Q134 177 131 172 Z" fill="#181c24"/>
+          <ellipse cx="150" cy="187" rx="8" ry="3.5" fill="#1f242d" opacity="0.85"/>
+          <path d="M137 178 Q150 184 163 178" fill="none" stroke="#9f5848" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M117 132 Q129 127 140 132" fill="none" stroke="#181c24" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M160 132 Q171 127 183 132" fill="none" stroke="#181c24" stroke-width="3.5" stroke-linecap="round"/>
+          <ellipse cx="129" cy="141" rx="6.5" ry="4.5" fill="#ffffff"/>
+          <circle cx="129" cy="141" r="3.2" fill="#1e1b18"/>
+          <ellipse cx="171" cy="141" rx="6.5" ry="4.5" fill="#ffffff"/>
+          <circle cx="171" cy="141" r="3.2" fill="#1e1b18"/>
+          <path d="M150 139 L147 158 Q150 161 154 158" fill="none" stroke="#c88d6b" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M99 124 C95 84, 116 58, 150 58 C184 58, 205 84, 201 124 C198 104, 186 94, 150 94 C114 94, 102 104, 99 124 Z" fill="#14171f"/>
+          <circle cx="116" cy="76" r="16" fill="#14171f"/>
+          <circle cx="138" cy="67" r="18" fill="#14171f"/>
+          <circle cx="164" cy="68" r="18" fill="#14171f"/>
+          <circle cx="185" cy="78" r="15" fill="#14171f"/>
+        </svg>
+      `;
+      return 'data:image/svg+xml;utf8,' + encodeURIComponent(svgPortrait);
+    }
+
+    function handlePhotoChainError(imgEl) {
+      if (savedPhotoDataUrl) {
+        imgEl.onerror = null;
+        imgEl.src = savedPhotoDataUrl;
+        return;
+      }
+      if (photoAttemptStage === 0) {
+        photoAttemptStage = 1;
+        imgEl.src = 'Photo.jpg';
+        return;
+      }
+      imgEl.onerror = null;
+      imgEl.src = getStudioPortraitFallbackDataURI();
+    }
+
+    function applySavedPhotoUI(dataUrl) {
+      savedPhotoDataUrl = dataUrl;
+      const img = document.getElementById('profile-photo-img');
+      if (img && dataUrl) {
+        img.onerror = null;
+        img.src = dataUrl;
+      }
+      document.getElementById('photo-saved-badge')?.classList.toggle('hidden', !dataUrl);
+      document.getElementById('photo-reset-btn')?.classList.toggle('hidden', !dataUrl);
+    }
+
+    function processPhotoFile(file) {
+      if (!file || !file.type.startsWith('image/')) {
+        showToast('Please select a valid image file (Photo_2.jpg / PNG)');
+        return;
+      }
+      const reader = new FileReader();
+      reader.onload = async function(e) {
+        const dataUrl = e.target.result;
+        applySavedPhotoUI(dataUrl);
+        await saveAssetPersistent('suheal_portrait_photo', dataUrl);
+        showToast(`Saved ${file.name} permanently in browser storage`);
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function handlePhotoUpload(event) {
+      const file = event.target.files?.[0];
+      if (file) processPhotoFile(file);
+      event.target.value = '';
+    }
+
+    function handlePhotoDragOver(event) {
+      event.preventDefault();
+      document.getElementById('photo-drop-zone')?.classList.add('ring-4', 'ring-brand-500', 'rounded-3xl');
+    }
+
+    function handlePhotoDragLeave(event) {
+      event.preventDefault();
+      document.getElementById('photo-drop-zone')?.classList.remove('ring-4', 'ring-brand-500', 'rounded-3xl');
+    }
+
+    function handlePhotoDrop(event) {
+      event.preventDefault();
+      document.getElementById('photo-drop-zone')?.classList.remove('ring-4', 'ring-brand-500', 'rounded-3xl');
+      const file = event.dataTransfer?.files?.[0];
+      if (file) processPhotoFile(file);
+    }
+
+    async function resetSavedPhoto() {
+      savedPhotoDataUrl = null;
+      await deleteAssetPersistent('suheal_portrait_photo');
+      photoAttemptStage = 0;
+      const img = document.getElementById('profile-photo-img');
+      img.onerror = () => handlePhotoChainError(img);
+      img.src = 'Photo_2.jpg';
+      applySavedPhotoUI(null);
+      showToast('Reset saved portrait photo');
+    }
+
+    // =========================================================================
+    // 3. STRUCTURED PORTFOLIO DATA (100% Accurate to Suheal I S Resume & Certs)
+    // =========================================================================
+    const PROJECTS_DATA = [
+      {
+        id: 'stock-lstm',
+        title: 'Social Media Analysis for Stock Market Prediction',
+        date: 'May 2025',
+        category: 'AI & ML',
+        icon: 'fa-chart-line',
+        summary: 'Prediction of stock market based on historical data from social media using a Long Short-Term Memory (LSTM) model, evaluating Accuracy, Precision, Recall, F1 Score, F1 Beta Score, RMSE, and MAE.',
+        details: 'This project was based on prediction of stock market based on historical data from social media by using long short term memory model and also predict the Accuracy, Precision, Recall, F1 Score, F1 Beta Score, RMSE, MAE of the model.',
+        metrics: ['Accuracy', 'Precision', 'Recall', 'F1 Score & F1 Beta Score', 'RMSE', 'MAE'],
+        stack: ['Python', 'LSTM Model', 'Social Media Analytics', 'Google Colab', 'Evaluation Metrics']
+      },
+      {
+        id: 'billy-buddy',
+        title: 'Billy-Buddy Against Cyber Bullying',
+        date: 'January 2025',
+        category: 'Web & Chatbot',
+        icon: 'fa-shield-heart',
+        summary: 'Design and deployment of a victim support chatbot leveraging machine learning technologies with an integrated option for registering complaints against online abuse.',
+        details: 'This project was based on the design and deployment of a victim support chatbot leveraging machine learning technologies which also had an option of registering a complain if faced any kind of online abuse.',
+        metrics: ['ML Victim Support Bot', 'Online Abuse Complaint Registration', 'NLP Conversational Flow'],
+        stack: ['Machine Learning', 'Chatbot Deployment', 'Python', 'Web Development']
+      },
+      {
+        id: 'gesture-robot',
+        title: 'Robotic Car with Gesture Control',
+        date: 'January 2023',
+        category: 'IoT & Robotics',
+        icon: 'fa-hand-sparkles',
+        summary: 'Hand-gesture-controlled robot using accelerometers, gyroscopes, and microcontrollers to interpret hand movements without remote controls or smartphones.',
+        details: 'This whole project was based on a type of robot that can be controlled using hand gestures rather than traditional methods like remote controls or smartphones. These cars typically use sensors, such as accelerometers and gyroscopes, along with microcontrollers to interpret the user\'s hand movements.',
+        metrics: ['Touchless Hand-Gesture Control', 'Accelerometer & Gyroscope Sensors', 'Microcontroller Actuation'],
+        stack: ['Accelerometers', 'Gyroscopes', 'Microcontrollers', 'Embedded Robotics']
+      },
+      {
+        id: 'plant-watering',
+        title: 'Automatic Plant Watering System',
+        date: 'June 2022',
+        category: 'IoT & Robotics',
+        icon: 'fa-seedling',
+        summary: 'Automated plant watering device utilizing soil moisture sensors, a water reservoir, and programmed delivery based on soil moisture, time, or environmental conditions.',
+        details: 'This project was based on a device or setup designed to water plants at regular intervals without human intervention. It typically includes sensors to monitor soil moisture levels, a water reservoir, and a mechanism to deliver water to the plants. The system can be programmed to water the plants based on soil moisture, time, or other environmental conditions, ensuring optimal hydration for healthy plant growth.',
+        metrics: ['Soil Moisture Monitoring', 'Scheduled & Condition-Based Delivery', 'Zero Human Intervention'],
+        stack: ['Soil Moisture Sensors', 'Water Reservoir Control', 'Microcontroller Automation', 'IoT Hardware']
+      }
+    ];
+
+    const CERTIFICATES_DATA = [
+      {
+        id: 'kodnest',
+        title: 'Full Stack Development',
+        subtitle: 'COURSE CERTIFICATE',
+        issuer: 'KodNest',
+        date: 'June 14, 2026',
+        credentialId: '276ec340-2ab1-4ebe-b7f8-9386fb679c23',
+        fileName: 'KOD6OTV37-Suheal I S.pdf',
+        signatory: 'Akash — CEO & Co-Founder, KodNest',
+        recipient: 'Suheal I S',
+        bodyText: 'Completed a six-month training program in Java & Python Full Stack Development, covering Competitive Programming, Web Development, SQL, and Testing, equipping learners for a versatile tech career.',
+        skills: ['Java Full Stack', 'Python', 'Competitive Programming', 'Web Development', 'SQL', 'Testing'],
+        localDataUrl: null,
+        localFileType: null,
+        localFileName: null
+      },
+      {
+        id: 'simplilearn-js',
+        title: 'JavaScript for Beginners',
+        subtitle: 'CERTIFICATE OF COMPLETION',
+        issuer: 'simplilearn SkillUP',
+        date: '29th Apr 2024',
+        credentialId: '5096892',
+        fileName: 'JavaScript_for_Beginners.pdf',
+        signatory: 'Krishna Kumar — CEO, Simplilearn',
+        recipient: 'SUHEAL I S',
+        bodyText: 'has successfully completed the online course: JavaScript for Beginners. This professional has demonstrated initiative and a commitment to deepening their skills and advancing their career. Well done!',
+        skills: ['JavaScript', 'Web Scripting', 'DOM & Events', 'Front-End Logic'],
+        localDataUrl: null,
+        localFileType: null,
+        localFileName: null
+      },
+      {
+        id: 'teachnook-web',
+        title: 'Web Development',
+        subtitle: 'Certificate of Course Completion',
+        issuer: 'Teachnook × Wissenaire (IIT Bhubaneswar)',
+        date: '12/10/2023',
+        credentialId: 'TNINTC23-7094',
+        fileName: 'Teachnook COURSE Completion Certificate _ Suheal I.S.pdf',
+        signatory: 'Academic Head & Sr. HR Manager — Teachnook',
+        recipient: 'Suheal I.S',
+        bodyText: 'has successfully completed Web Development with Teachnook from 01/08/2023 to 30/09/2023 in association with Wissenaire (The Techno-Management Fest of IIT Bhubaneswar). During this course, the student has found to be keen and enthusiastic Candidate.',
+        skills: ['Web Development', 'HTML5 & CSS3', 'Responsive UI', 'IIT Bhubaneswar Wissenaire'],
+        localDataUrl: null,
+        localFileType: null,
+        localFileName: null
+      },
+      {
+        id: 'simplilearn-ml',
+        title: 'Machine Learning',
+        subtitle: 'Declaration of Completion',
+        issuer: 'SkillUP by Simplilearn',
+        date: '02nd Dec 2022',
+        credentialId: '3979556',
+        fileName: 'Machine_Learning.pdf',
+        signatory: 'Krishna Kumar — CEO, Simplilearn',
+        recipient: 'SUHEAL I.S',
+        bodyText: 'has successfully completed the online course: Machine Learning. This professional has demonstrated initiative and a commitment to deepening their skills and advancing their career. Well done!',
+        skills: ['Machine Learning', 'Supervised & Unsupervised Models', 'Predictive Analytics', 'AI Foundations'],
+        localDataUrl: null,
+        localFileType: null,
+        localFileName: null
+      }
+    ];
+
+    const SKILLS_DATA = {
+      tools: [
+        { name: 'Google Workspace', tag: 'Cloud Suite' },
+        { name: 'Google Apps Script', tag: 'Automation' },
+        { name: 'DriveApp', tag: 'Workspace API' },
+        { name: 'SpreadsheetApp', tag: 'Workspace API' },
+        { name: 'UrlFetchApp', tag: 'API Fetch' },
+        { name: 'Wireshark', tag: 'Packet Analysis' },
+        { name: 'Neo-Trace Pro', tag: 'Network Trace' },
+        { name: 'Net Scan Tools Pro', tag: 'Network Diagnostics' },
+        { name: 'Visual Studio Code', tag: 'IDE' },
+        { name: 'Collab', tag: 'ML Notebooks' },
+        { name: 'Matlab', tag: 'Scientific Computing' },
+        { name: 'Eclipse IDE', tag: 'Java IDE' },
+        { name: 'MS - Excel', tag: 'Data & Reporting' },
+        { name: 'Power Point', tag: 'Presentations' },
+        { name: 'Outlook', tag: 'Enterprise Mail' },
+        { name: 'MS Teams', tag: 'Collaboration' },
+        { name: 'Java & Python', tag: 'Full Stack' },
+        { name: 'SQL & Web Dev', tag: 'Database & Web' }
+      ],
+      skills: [
+        { name: 'Interpersonal skills', tag: 'Communication' },
+        { name: 'Team Management', tag: 'Leadership' },
+        { name: 'Problem-solving skills', tag: 'Analytical' },
+        { name: 'Consistency', tag: 'Execution' },
+        { name: 'Attention to Accuracy', tag: 'Quality' },
+        { name: 'Responsiveness', tag: 'Agile' },
+        { name: 'Risk Management', tag: 'Governance' },
+        { name: 'Pro-Active', tag: 'Initiative' },
+        { name: 'Leadership', tag: 'Captaincy' }
+      ],
+      competencies: [
+        { name: 'Accountability', tag: 'Ownership' },
+        { name: 'Agility', tag: 'Adaptability' },
+        { name: 'Attention to accuracy', tag: 'Precision' },
+        { name: 'Confidentiality', tag: 'Trust' },
+        { name: 'Empathy', tag: 'Teamwork' },
+        { name: 'Initiatives', tag: 'Drive' },
+        { name: 'Pro-active', tag: 'Forward-Looking' },
+        { name: 'Consistency', tag: 'Reliability' },
+        { name: 'Customer focused', tag: 'Client Value' },
+        { name: 'Lateral Thinking', tag: 'Innovation' },
+        { name: 'Simplify', tag: 'Clarity' },
+        { name: 'Responsiveness', tag: 'Speed' },
+        { name: 'Detail Oriented', tag: 'Thoroughness' },
+        { name: 'Interpersonal skills (Cross functionality)', tag: 'Cross-Functional' },
+        { name: 'Role play/Situational Leadership', tag: 'Situational Lead' }
+      ]
+    };
+
+    let currentProjectFilter = 'all';
+    let currentSkillTab = 'all';
+    let pendingCertUploadId = null;
+
+    // =========================================================================
+    // 4. INITIALIZATION & THEME TOGGLE
+    // =========================================================================
+    document.addEventListener('DOMContentLoaded', async () => {
+      // Restore persisted photo if previously uploaded
+      const persistedPhoto = await loadAssetPersistent('suheal_portrait_photo');
+      if (persistedPhoto) {
+        applySavedPhotoUI(persistedPhoto);
+      }
+
+      // Restore persisted certificate attachments if previously uploaded
+      const persistedCerts = await loadAssetPersistent('suheal_certificates_map');
+      if (persistedCerts && typeof persistedCerts === 'object') {
+        Object.assign(savedCertFilesMap, persistedCerts);
+        CERTIFICATES_DATA.forEach(cert => {
+          if (savedCertFilesMap[cert.id]) {
+            cert.localDataUrl = savedCertFilesMap[cert.id].dataUrl;
+            cert.localFileType = savedCertFilesMap[cert.id].fileType;
+            cert.localFileName = savedCertFilesMap[cert.id].fileName;
+          }
+        });
+      }
+
+      renderProjects();
+      renderCertificates();
+      renderSkillsMatrix();
+      updateThemeIcon();
+    });
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      html.classList.toggle('dark');
+      updateThemeIcon();
+      showToast(html.classList.contains('dark') ? 'Switched to Executive Dark Mode' : 'Switched to Clean Light Mode');
+    }
+
+    function updateThemeIcon() {
+      const icon = document.getElementById('theme-icon');
+      const isDark = document.documentElement.classList.contains('dark');
+      icon.className = isDark ? 'fa-solid fa-sun text-sm' : 'fa-solid fa-moon text-sm text-indigo-600';
+    }
+
+    // =========================================================================
+    // 5. STANDALONE SELF-CONTAINED HTML EXPORT
+    // =========================================================================
+    function exportStandaloneHTML() {
+      const clonedDoc = document.documentElement.cloneNode(true);
+      const clonedImg = clonedDoc.querySelector('#profile-photo-img');
+      const liveImg = document.getElementById('profile-photo-img');
+      if (clonedImg && liveImg && liveImg.src) {
+        clonedImg.setAttribute('src', liveImg.src);
+      }
+
+      // Inject persisted photo & certificates directly into exported script state
+      const embeddedPayload = {
+        photo: savedPhotoDataUrl || (liveImg && liveImg.src.startsWith('data:') ? liveImg.src : null),
+        certs: savedCertFilesMap
+      };
+      const payloadScript = clonedDoc.ownerDocument.createElement('script');
+      payloadScript.textContent = `window.__EMBEDDED_PORTFOLIO_ASSETS__ = ${JSON.stringify(embeddedPayload)};`;
+      clonedDoc.querySelector('head').appendChild(payloadScript);
+
+      const htmlString = '<!DOCTYPE html>\n' + clonedDoc.outerHTML;
+      const blob = new Blob([htmlString], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Suheal-IS-Portfolio.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('Downloaded standalone Suheal-IS-Portfolio.html');
+    }
+
+    // Check if opened from an exported standalone HTML bundle
+    if (window.__EMBEDDED_PORTFOLIO_ASSETS__) {
+      if (window.__EMBEDDED_PORTFOLIO_ASSETS__.photo) {
+        savedPhotoDataUrl = window.__EMBEDDED_PORTFOLIO_ASSETS__.photo;
+      }
+      if (window.__EMBEDDED_PORTFOLIO_ASSETS__.certs) {
+        Object.assign(savedCertFilesMap, window.__EMBEDDED_PORTFOLIO_ASSETS__.certs);
+      }
+    }
+
+    // =========================================================================
+    // 6. CLIPBOARD & TOAST UTILITIES
+    // =========================================================================
+    function copyPortfolioLink() {
+      copyText('https://suheal-is.dev/suheal-is-portfolio', 'Portfolio URL');
+    }
+
+    function copyText(text, label = 'Text') {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(`${label} copied to clipboard`);
+      } catch (err) {
+        showToast(`Unable to copy ${label}`);
+      }
+      document.body.removeChild(textarea);
+    }
+
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 dark:bg-brand-600 text-white text-xs sm:text-sm font-medium shadow-xl border border-white/10 transition-all duration-300';
+      toast.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-300"></i><span>${message}</span>`;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(8px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 2800);
+    }
+
+    // =========================================================================
+    // 7. TIMELINE FILTERING
+    // =========================================================================
+    function filterTimeline(type) {
+      document.querySelectorAll('.tl-btn').forEach(btn => {
+        const active = btn.getAttribute('data-tl-filter') === type;
+        btn.className = active
+          ? 'tl-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-brand-600 text-slate-900 dark:text-white shadow-sm transition-all cursor-pointer'
+          : 'tl-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer';
+      });
+
+      document.querySelectorAll('.tl-card').forEach(card => {
+        const cardType = card.getAttribute('data-tl-type');
+        card.style.display = (type === 'all' || cardType === type) ? 'block' : 'none';
+      });
+    }
+
+    // =========================================================================
+    // 8. PROJECTS RENDERING, FILTERING & DETAIL MODAL
+    // =========================================================================
+    function filterProjects(category) {
+      currentProjectFilter = category;
+      document.querySelectorAll('.proj-filter-btn').forEach(btn => {
+        const active = btn.getAttribute('data-proj-filter') === category;
+        btn.className = active
+          ? 'proj-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-brand-600 text-white shadow-sm transition-all cursor-pointer'
+          : 'proj-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 transition-all cursor-pointer';
+      });
+      renderProjects();
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById('projects-grid');
+      const filtered = currentProjectFilter === 'all'
+        ? PROJECTS_DATA
+        : PROJECTS_DATA.filter(p => p.category === currentProjectFilter);
+
+      grid.innerHTML = filtered.map(proj => `
+        <article
+          onclick="openProjectModal('${proj.id}')"
+          class="group rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm hover:border-brand-500/70 hover:shadow-lg transition-all cursor-pointer flex flex-col justify-between"
+        >
+          <div class="space-y-4">
+            <div class="flex items-start justify-between gap-3">
+              <div class="w-11 h-11 rounded-xl bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center text-lg shrink-0 group-hover:scale-110 transition-transform">
+                <i class="fa-solid ${proj.icon}"></i>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-mono font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+                  ${proj.date}
+                </span>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-brand-50 dark:bg-brand-950/70 text-brand-700 dark:text-brand-300 border border-brand-200/60 dark:border-brand-800/60">
+                  ${proj.category}
+                </span>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white group-hover:text-brand-600 dark:group-hover:text-brand-400 transition-colors">
+                ${proj.title}
+              </h3>
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                ${proj.summary}
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800/80 flex items-center justify-between gap-2">
+            <div class="flex flex-wrap gap-1.5">
+              ${proj.stack.slice(0, 3).map(s => `
+                <span class="px-2 py-0.5 rounded-md text-[11px] font-mono bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300">${s}</span>
+              `).join('')}
+            </div>
+            <span class="text-xs font-semibold text-brand-600 dark:text-brand-400 inline-flex items-center gap-1 shrink-0">
+              Inspect <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function openProjectModal(projectId) {
+      const proj = PROJECTS_DATA.find(p => p.id === projectId);
+      if (!proj) return;
+
+      const modal = document.getElementById('project-modal');
+      const content = document.getElementById('project-modal-content');
+
+      content.innerHTML = `
+        <div class="p-6 sm:p-8 space-y-6">
+          <div class="flex items-start justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+            <div class="flex items-center gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-brand-600 text-white flex items-center justify-center text-xl shadow-md">
+                <i class="fa-solid ${proj.icon}"></i>
+              </div>
+              <div>
+                <div class="flex items-center gap-2 text-xs font-mono text-brand-600 dark:text-brand-400 font-semibold">
+                  <span>${proj.category}</span>
+                  <span>&bull;</span>
+                  <span>${proj.date}</span>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-0.5">${proj.title}</h3>
+              </div>
+            </div>
+            <button onclick="closeProjectModal()" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-900 dark:hover:text-white cursor-pointer">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <h4 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Project Description</h4>
+              <p class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed">${proj.details}</p>
+            </div>
+
+            <div>
+              <h4 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Key Technical Highlights</h4>
+              <div class="flex flex-wrap gap-2">
+                ${proj.metrics.map(m => `
+                  <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">
+                    <i class="fa-solid fa-check"></i> ${m}
+                  </span>
+                `).join('')}
+              </div>
+            </div>
+
+            <div>
+              <h4 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Technologies &amp; Hardware</h4>
+              <div class="flex flex-wrap gap-2">
+                ${proj.stack.map(s => `
+                  <span class="px-3 py-1.5 rounded-xl text-xs font-mono bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">${s}</span>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-slate-200 dark:border-slate-800 flex justify-end">
+            <button onclick="closeProjectModal()" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-brand-600 hover:bg-brand-500 text-white cursor-pointer">
+              Close Project Details
+            </button>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // =========================================================================
+    // 9. ORIGINAL CERTIFICATE DOCUMENT RENDERERS & PERSISTENT ATTACHMENTS
+    // =========================================================================
+    function buildOriginalCertificateHTML(cert, isFullSize = false) {
+      const pad = isFullSize ? 'p-6 sm:p-10' : 'p-4 sm:p-5';
+      const titleSize = isFullSize ? 'text-xl sm:text-3xl' : 'text-base sm:text-lg';
+      const nameSize = isFullSize ? 'text-2xl sm:text-4xl' : 'text-lg sm:text-xl';
+      const bodySize = isFullSize ? 'text-xs sm:text-sm leading-relaxed' : 'text-[11px] leading-snug line-clamp-3';
+
+      if (cert.id === 'kodnest') {
+        return `
+          <div class="relative bg-white text-slate-900 border-2 border-slate-300 rounded-xl shadow-inner overflow-hidden ${pad}">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-amber-400/15 rounded-bl-full pointer-events-none"></div>
+            <div class="flex items-start justify-between gap-3 border-b border-slate-200 pb-3">
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-2 border-slate-900 flex items-center justify-center bg-white shrink-0 shadow-sm">
+                  <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-slate-950 flex items-center justify-center">
+                    <span class="text-amber-400 font-extrabold text-base sm:text-lg">K</span>
+                  </div>
+                </div>
+                <div>
+                  <div class="text-[10px] font-mono font-bold tracking-widest uppercase text-slate-500">KODNEST CERTIFIED</div>
+                  <div class="text-xs sm:text-sm font-extrabold tracking-wider uppercase text-slate-900">${cert.subtitle}</div>
+                </div>
+              </div>
+              <span class="px-2 py-0.5 rounded bg-amber-400/20 text-amber-900 border border-amber-400/50 font-mono text-[10px] font-bold">
+                VERIFIED
+              </span>
+            </div>
+
+            <div class="py-3 sm:py-5 space-y-1.5 sm:space-y-2.5">
+              <h4 class="font-serifCert font-bold text-slate-900 ${titleSize}">${cert.title}</h4>
+              <div class="text-[10px] font-mono uppercase tracking-widest text-slate-500">ISSUED TO</div>
+              <div class="font-bold text-amber-600 tracking-wide ${nameSize}">${cert.recipient}</div>
+              <p class="text-slate-700 ${bodySize}">${cert.bodyText}</p>
+            </div>
+
+            <div class="pt-3 border-t border-slate-200 flex flex-wrap items-end justify-between gap-2 text-[10px] sm:text-xs font-mono">
+              <div>
+                <div class="font-serifCert italic text-slate-800 text-sm sm:text-base">Akash</div>
+                <div class="font-bold text-slate-900">KodNest</div>
+                <div class="text-slate-500 text-[10px]">CEO &amp; Co-Founder, KodNest</div>
+              </div>
+              <div class="text-right space-y-0.5">
+                <div class="text-slate-600">Issued on <strong class="text-slate-900">${cert.date}</strong></div>
+                <div class="text-slate-500 text-[9px] sm:text-[11px] break-all">ID: ${cert.credentialId}</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (cert.id === 'simplilearn-js') {
+        return `
+          <div class="relative bg-slate-50 text-slate-900 border-2 border-blue-900/30 rounded-xl shadow-inner overflow-hidden flex">
+            <div class="w-14 sm:w-20 bg-[#102a54] border-r-2 border-amber-400 flex flex-col items-center justify-between py-4 shrink-0 relative">
+              <div class="w-full h-1 bg-amber-400/60"></div>
+              <div class="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-amber-400 p-1 shadow-md flex items-center justify-center">
+                <div class="w-full h-full rounded-full bg-white border-2 border-[#102a54] flex items-center justify-center gap-0.5">
+                  <span class="w-1 h-4 bg-amber-500 rounded-full"></span>
+                  <span class="w-1 h-5 bg-amber-500 rounded-full"></span>
+                  <span class="w-1 h-4 bg-sky-500 rounded-full"></span>
+                </div>
+              </div>
+              <div class="w-full h-1 bg-amber-400/60"></div>
+            </div>
+
+            <div class="flex-1 ${pad} relative flex flex-col justify-between">
+              <div class="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-amber-500"></div>
+              <div class="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-amber-500"></div>
+
+              <div>
+                <div class="flex items-center gap-1.5 text-xs sm:text-sm font-extrabold">
+                  <span class="text-[#102a54]">simplilearn</span>
+                  <span class="text-sky-600">Skill<span class="text-amber-500">UP</span></span>
+                </div>
+                <div class="mt-2 text-[10px] sm:text-xs font-bold tracking-widest uppercase text-slate-600">${cert.subtitle}</div>
+                <div class="mt-1 font-extrabold text-[#102a54] tracking-wide ${nameSize}">${cert.recipient}</div>
+                <p class="mt-1 text-slate-600 ${bodySize}">
+                  has successfully completed the online course: <strong class="text-slate-900">${cert.title}</strong>
+                </p>
+              </div>
+
+              <div class="mt-3 pt-2.5 border-t border-slate-200 flex items-end justify-between gap-2 text-[10px] sm:text-xs">
+                <div>
+                  <div class="font-bold text-slate-800">${cert.date}</div>
+                  <div class="font-mono text-slate-500 text-[10px]">Certificate code: ${cert.credentialId}</div>
+                </div>
+                <div class="text-right">
+                  <div class="font-serifCert italic text-slate-800 text-sm">Krishna Kumar</div>
+                  <div class="text-[10px] text-slate-600 font-semibold">CEO, Simplilearn</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (cert.id === 'teachnook-web') {
+        return `
+          <div class="relative bg-[#f4f6fa] text-slate-900 border-2 border-slate-300 rounded-xl shadow-inner overflow-hidden ${pad}">
+            <div class="flex items-start justify-between gap-3 border-b border-slate-300 pb-3">
+              <div class="flex items-center gap-2.5">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-slate-300 border-2 border-slate-700 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-star text-slate-900 text-sm sm:text-base"></i>
+                </div>
+                <div>
+                  <div class="font-extrabold text-slate-900 text-xs sm:text-sm tracking-tight">Teachnook</div>
+                  <div class="text-[9px] font-mono uppercase text-slate-500">STARTING POINT FOR YOUR CAREER PATH</div>
+                </div>
+              </div>
+              <div class="text-right">
+                <div class="text-[9px] font-mono uppercase text-slate-500">THE TECHNO MANAGEMENT FEST</div>
+                <div class="font-extrabold text-indigo-950 text-xs sm:text-sm">WISSENAIRE</div>
+                <div class="text-[10px] font-bold text-slate-700">IIT BHUBANESWAR</div>
+              </div>
+            </div>
+
+            <div class="py-3 sm:py-4 space-y-1.5">
+              <div class="text-xs sm:text-sm font-serifCert font-bold text-slate-800">${cert.subtitle}</div>
+              <div class="font-extrabold text-indigo-950 ${nameSize}">${cert.recipient}</div>
+              <p class="text-slate-700 ${bodySize}">
+                has successfully completed <strong class="text-slate-900">Web Development</strong> with Teachnook from <strong>01/08/2023</strong> to <strong>30/09/2023</strong>.
+              </p>
+            </div>
+
+            <div class="pt-2.5 border-t border-slate-300 flex flex-wrap items-center justify-between gap-2 text-[10px] sm:text-xs font-mono">
+              <div class="bg-white px-2.5 py-1 rounded border border-slate-300">
+                <span class="text-slate-500">Certificate ID:</span> <strong class="text-slate-900">${cert.credentialId}</strong>
+              </div>
+              <div class="text-slate-600">Date: <strong class="text-slate-900">${cert.date}</strong></div>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="relative bg-white text-slate-900 border-2 border-sky-700/30 rounded-xl shadow-inner overflow-hidden ${pad}">
+          <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+            <div>
+              <div class="text-base sm:text-lg font-extrabold tracking-tight text-sky-600">
+                Skill<span class="text-amber-500">UP</span>
+              </div>
+              <div class="text-[10px] text-slate-500 font-medium">by Simplilearn</div>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-800 border border-sky-200 font-mono text-[10px] font-bold">
+              CODE: ${cert.credentialId}
+            </span>
+          </div>
+
+          <div class="py-3 sm:py-4 space-y-1.5">
+            <div class="text-xs sm:text-sm font-serifCert font-bold text-slate-700">${cert.subtitle}</div>
+            <div class="font-extrabold text-slate-900 tracking-wide ${nameSize}">${cert.recipient}</div>
+            <p class="text-slate-600 ${bodySize}">
+              has successfully completed the online course: <strong class="text-sky-700">${cert.title}</strong>
+            </p>
+          </div>
+
+          <div class="pt-2.5 border-t border-slate-200 flex items-end justify-between text-[10px] sm:text-xs">
+            <div>
+              <div class="font-bold text-slate-800">${cert.date}</div>
+              <div class="font-mono text-slate-500 text-[10px]">Certificate code: ${cert.credentialId}</div>
+            </div>
+            <div class="text-right">
+              <div class="font-serifCert italic text-slate-800 text-sm">Krishna Kumar</div>
+              <div class="text-[10px] text-slate-600 font-semibold">CEO, Simplilearn</div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCertificates() {
+      const grid = document.getElementById('certificates-grid');
+      grid.innerHTML = CERTIFICATES_DATA.map(cert => `
+        <article class="group rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-4 sm:p-5 shadow-sm hover:border-brand-500 hover:shadow-xl transition-all flex flex-col justify-between gap-4">
+          <div onclick="openCertModal('${cert.id}')" class="cursor-pointer transition-transform duration-300 group-hover:scale-[1.01]" title="Click to inspect full-size certificate">
+            ${buildOriginalCertificateHTML(cert, false)}
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 dark:border-slate-800/80">
+            <div class="min-w-0">
+              <div class="text-xs font-bold text-slate-900 dark:text-white truncate">${cert.title}</div>
+              <div class="text-[11px] font-mono text-slate-500 dark:text-slate-400 truncate">${cert.localFileName || cert.fileName}</div>
+            </div>
+
+            <div class="flex items-center gap-2 shrink-0 no-print">
+              <button
+                type="button"
+                onclick="triggerCertFileUpload('${cert.id}')"
+                class="px-2.5 py-1.5 rounded-xl text-[11px] font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition-colors cursor-pointer"
+                title="Attach your local PDF or image copy (persisted across reloads)"
+              >
+                <i class="fa-solid fa-paperclip text-brand-500 mr-1"></i>${cert.localDataUrl ? 'Saved' : 'Attach File'}
+              </button>
+
+              <button
+                type="button"
+                onclick="openCertModal('${cert.id}')"
+                class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-brand-600 hover:bg-brand-500 text-white shadow-sm transition-colors cursor-pointer"
+              >
+                <i class="fa-solid fa-expand mr-1"></i>View Full
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function triggerCertFileUpload(certId) {
+      pendingCertUploadId = certId;
+      document.getElementById('cert-upload-input').click();
+    }
+
+    function handleCertFileUpload(event) {
+      const file = event.target.files?.[0];
+      if (!file || !pendingCertUploadId) return;
+      const cert = CERTIFICATES_DATA.find(c => c.id === pendingCertUploadId);
+      if (!cert) return;
+
+      const reader = new FileReader();
+      reader.onload = async function(e) {
+        const dataUrl = e.target.result;
+        cert.localDataUrl = dataUrl;
+        cert.localFileType = file.type;
+        cert.localFileName = file.name;
+
+        savedCertFilesMap[cert.id] = {
+          dataUrl,
+          fileType: file.type,
+          fileName: file.name
+        };
+        await saveAssetPersistent('suheal_certificates_map', savedCertFilesMap);
+
+        renderCertificates();
+        openCertModal(cert.id);
+        showToast(`Saved ${file.name} permanently`);
+      };
+      reader.readAsDataURL(file);
+      event.target.value = '';
+    }
+
+    function openCertModal(certId) {
+      const cert = CERTIFICATES_DATA.find(c => c.id === certId);
+      if (!cert) return;
+
+      const modal = document.getElementById('cert-modal');
+      const content = document.getElementById('cert-modal-content');
+
+      let attachedPreviewBlock = '';
+      if (cert.localDataUrl) {
+        if (cert.localFileType && cert.localFileType.startsWith('image/')) {
+          attachedPreviewBlock = `
+            <div class="space-y-2">
+              <div class="text-xs font-mono font-semibold text-emerald-600 dark:text-emerald-400">ATTACHED LOCAL DOCUMENT IMAGE (${cert.localFileName})</div>
+              <img src="${cert.localDataUrl}" alt="${cert.title}" class="w-full max-h-[55vh] object-contain rounded-2xl border border-slate-200 dark:border-slate-700 bg-white" />
+            </div>
+          `;
+        } else {
+          attachedPreviewBlock = `
+            <div class="space-y-2">
+              <div class="text-xs font-mono font-semibold text-emerald-600 dark:text-emerald-400">ATTACHED LOCAL PDF DOCUMENT (${cert.localFileName})</div>
+              <iframe src="${cert.localDataUrl}" class="w-full h-[55vh] rounded-2xl border border-slate-200 dark:border-slate-700 bg-white"></iframe>
+            </div>
+          `;
+        }
+      }
+
+      content.innerHTML = `
+        <div class="p-5 sm:p-8 space-y-5">
+          <div class="flex items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-800 pb-4">
+            <div>
+              <div class="inline-flex items-center gap-2 text-xs font-mono font-semibold text-emerald-600 dark:text-emerald-400">
+                <i class="fa-solid fa-shield-check"></i>
+                <span>ORIGINAL VERIFIED CERTIFICATE &bull; ${cert.localFileName || cert.fileName}</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-0.5">${cert.title} &mdash; ${cert.issuer}</h3>
+            </div>
+            <button onclick="closeCertModal()" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-900 dark:hover:text-white cursor-pointer">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+
+          ${attachedPreviewBlock || buildOriginalCertificateHTML(cert, true)}
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-3 border-t border-slate-200 dark:border-slate-800">
+            <div class="flex flex-wrap gap-1.5">
+              ${cert.skills.map(s => `
+                <span class="px-2.5 py-1 rounded-lg text-xs font-medium bg-brand-50 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-200/70 dark:border-brand-800/70">${s}</span>
+              `).join('')}
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <button
+                type="button"
+                onclick="triggerCertFileUpload('${cert.id}')"
+                class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 cursor-pointer"
+              >
+                <i class="fa-solid fa-upload text-brand-500 mr-1.5"></i>${cert.localDataUrl ? 'Replace Local File' : 'Load Local PDF/JPG'}
+              </button>
+              <button
+                type="button"
+                onclick="copyText('${cert.credentialId}', 'Credential ID')"
+                class="px-3.5 py-2 rounded-xl text-xs font-mono font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 cursor-pointer"
+              >
+                <i class="fa-regular fa-copy text-brand-500 mr-1"></i>Copy ID
+              </button>
+              <button
+                type="button"
+                onclick="closeCertModal()"
+                class="px-4 py-2 rounded-xl text-xs font-semibold bg-brand-600 hover:bg-brand-500 text-white cursor-pointer"
+              >
+                Close
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCertModal() {
+      const modal = document.getElementById('cert-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // =========================================================================
+    // 10. SKILLS, TOOLS & COMPETENCIES MATRIX
+    // =========================================================================
+    function setSkillTab(tab) {
+      currentSkillTab = tab;
+      document.querySelectorAll('.skill-tab-btn').forEach(btn => {
+        const active = btn.getAttribute('data-skill-tab') === tab;
+        btn.className = active
+          ? 'skill-tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-brand-600 text-slate-900 dark:text-white shadow-sm transition-all cursor-pointer'
+          : 'skill-tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-all cursor-pointer';
+      });
+      renderSkillsMatrix();
+    }
+
+    function renderSkillsMatrix() {
+      const container = document.getElementById('skills-matrix-container');
+      const query = (document.getElementById('skill-search')?.value || '').trim().toLowerCase();
+
+      const sections = [
+        {
+          key: 'tools',
+          title: 'Hand on Tools & Tech',
+          icon: 'fa-screwdriver-wrench',
+          items: SKILLS_DATA.tools.filter(i => i.name.toLowerCase().includes(query) || i.tag.toLowerCase().includes(query))
+        },
+        {
+          key: 'skills',
+          title: 'Skills',
+          icon: 'fa-users-gear',
+          items: SKILLS_DATA.skills.filter(i => i.name.toLowerCase().includes(query) || i.tag.toLowerCase().includes(query))
+        },
+        {
+          key: 'competencies',
+          title: 'Key Competencies',
+          icon: 'fa-bolt',
+          items: SKILLS_DATA.competencies.filter(i => i.name.toLowerCase().includes(query) || i.tag.toLowerCase().includes(query))
+        }
+      ];
+
+      const visibleSections = currentSkillTab === 'all'
+        ? sections
+        : sections.filter(s => s.key === currentSkillTab);
+
+      container.className = visibleSections.length === 1
+        ? 'grid grid-cols-1 gap-6'
+        : 'grid grid-cols-1 lg:grid-cols-3 gap-6';
+
+      container.innerHTML = visibleSections.map(sec => `
+        <div class="rounded-2xl bg-white dark:bg-slatex-900/90 border border-slate-200/90 dark:border-slate-800/90 p-6 shadow-sm space-y-4">
+          <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800/80 pb-3">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-lg bg-brand-500/10 text-brand-600 dark:text-brand-400 flex items-center justify-center text-sm">
+                <i class="fa-solid ${sec.icon}"></i>
+              </span>
+              ${sec.title}
+            </h3>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-mono font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+              ${sec.items.length}
+            </span>
+          </div>
+
+          ${sec.items.length === 0 ? `
+            <p class="text-xs text-slate-500 py-4 text-center">No matching entries for "${query}".</p>
+          ` : `
+            <div class="flex flex-wrap gap-2">
+              ${sec.items.map(item => `
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-medium bg-slate-50 dark:bg-slatex-950/80 text-slate-800 dark:text-slate-200 border border-slate-200/80 dark:border-slate-800 hover:border-brand-500/60 transition-colors">
+                  <span>${item.name}</span>
+                  <span class="text-[10px] font-mono text-brand-600 dark:text-brand-400 opacity-80">&bull; ${item.tag}</span>
+                </span>
+              `).join('')}
+            </div>
+          `}
+        </div>
+      `).join('');
+    }
+
+    // =========================================================================
+    // 11. DIRECT GMAIL RECRUITER CONTACT DRAWER (NO OUTLOOK / NO MAILTO)
+    // =========================================================================
+    function openContactDrawer() {
+      const drawer = document.getElementById('contact-drawer');
+      drawer.classList.remove('hidden');
+      drawer.classList.add('flex');
+    }
+
+    function closeContactDrawer() {
+      const drawer = document.getElementById('contact-drawer');
+      drawer.classList.add('hidden');
+      drawer.classList.remove('flex');
+    }
+
+    function buildFormattedInquiryText() {
+      const name = (document.getElementById('rec-name')?.value || '').trim();
+      const role = (document.getElementById('rec-role')?.value || '').trim();
+      const msg = (document.getElementById('rec-msg')?.value || '').trim();
+      return `Hello Suheal I S,\n\n${msg}\n\nBest regards,\n${name}${role ? `\nRole / Company: ${role}` : ''}`;
+    }
+
+    function copyFormattedInquiry() {
+      const text = buildFormattedInquiryText();
+      copyText(text, 'Formatted message');
+    }
+
+    function handleGmailSubmit(event) {
+      event.preventDefault();
+      const subjectRaw = document.getElementById('rec-subject').value.trim() || 'Job Opportunity — Suheal I S';
+      const bodyRaw = buildFormattedInquiryText();
+
+      const gmailComposeUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent('suheal2003@gmail.com')}&su=${encodeURIComponent(subjectRaw)}&body=${encodeURIComponent(bodyRaw)}`;
+
+      window.open(gmailComposeUrl, '_blank', 'noopener,noreferrer');
+      showToast('Opened Gmail Compose in a new tab addressed to suheal2003@gmail.com');
+      closeContactDrawer();
+    }
+  </script>
+</body></html>
